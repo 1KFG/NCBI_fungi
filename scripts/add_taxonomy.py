@@ -3,12 +3,19 @@ import json, csv,sys, re
 import argparse
 from subprocess import Popen, PIPE, STDOUT
 
-# todo -figure out how to get subphylum from taxonkit ...
+# `taxonkit reformat2` accepts full rank names ({subphylum}, {subclass}); the older
+# `reformat -P` only knows k/p/c/o/f/g/s, which is why SUBPHYLUM used to be empty.
+# Each field is written as "<tag>__<name>" and parsed back by parse_lineage().
+# (A duplicate dict key 's' used to map both SUBPHYLUM and SPECIES; SPECIES won.)
+TAXONKIT_FORMAT = ('p__{phylum};sp__{subphylum};c__{class};sc__{subclass};'
+                   'o__{order};f__{family};g__{genus};s__{species}')
+TAXONKIT_REFORMAT = ['reformat2', '-I', '1', '-f', TAXONKIT_FORMAT]
 
 rankToName = {# 'k': 'Kingdom', # don't need to save Kingdom
               'p': 'PHYLUM',
-              's': 'SUBPHYLUM',
+              'sp': 'SUBPHYLUM',
               'c': 'CLASS',
+              'sc': 'SUBCLASS',
               'o': 'ORDER',
               'f': 'FAMILY',
               'g': 'GENUS',
@@ -22,6 +29,9 @@ parser.add_argument('--infile', dest='infile', default="lib/ncbi_accessions.csv"
 parser.add_argument('--outfile',dest='outfile',default="lib/ncbi_accessions_taxonomy.csv",
                     help="Output file for NCBI processing")
 parser.add_argument('--taxonkitdir',default="tmp/taxa",help="Directory for the taxonkit DB folder")
+parser.add_argument('--subphylum-fill', dest='subphylum_fill', default="lib/subphylum_fill.csv",
+                    help="CSV (PHYLUM,CLASS,SUBPHYLUM,NOTE) that supplies SUBPHYLUM where the NCBI "
+                         "taxonomy has none. CLASS may be blank (any class). Skipped if the file is missing.")
 parser.add_argument('--cpus','--cpu',default='4',help="number of CPUs to use")
 
 parser.add_argument('-v','--verbose', default=False, action='store_true', help="Verbose mode")
@@ -119,7 +129,7 @@ def parse_lineage(lineagestr):
             taxcols[newoutcol2num[rankToName[rank]]] = sanitize_name(name)
     return taxcols
 
-so, se = run_taxonkit(['reformat', '-I','1', '-P'], msg)
+so, se = run_taxonkit(TAXONKIT_REFORMAT, msg)
 unresolved_taxids = []
 if len(so) == 0:
     print("error no result for {}, error is {}".format(msg,se))
@@ -161,7 +171,7 @@ if unresolved_taxids:
         fallback_taxid_to_names.setdefault(cols[1].strip(), []).append(cols[0].strip())
 
     if fallback_taxid_to_names:
-        so, se = run_taxonkit(['reformat', '-I','1', '-P'], list(fallback_taxid_to_names.keys()))
+        so, se = run_taxonkit(TAXONKIT_REFORMAT, list(fallback_taxid_to_names.keys()))
         for str in so.decode().splitlines():
             taxrow = str.split("\t")
             fb_taxid = taxrow[0].strip()
@@ -175,6 +185,44 @@ if unresolved_taxids:
                         row = rows[acc]
                         for colnum, name in taxcols.items():
                             row[colnum] = name
+
+def load_subphylum_fill(path):
+    """(PHYLUM, CLASS) -> SUBPHYLUM. CLASS '' means any class in that phylum.
+    Lines starting with '#' are comments."""
+    fill = {}
+    try:
+        fh = open(path, newline='')
+    except FileNotFoundError:
+        print("[subphylum-fill] {} not found; no SUBPHYLUM fill applied".format(path), file=sys.stderr)
+        return fill
+    with fh:
+        lines = (l for l in fh if l.strip() and not l.lstrip().startswith('#'))
+        for rec in csv.DictReader(lines):
+            phylum = (rec.get('PHYLUM') or '').strip()
+            sub = (rec.get('SUBPHYLUM') or '').strip()
+            if phylum and sub:
+                fill[(phylum, (rec.get('CLASS') or '').strip())] = sub
+    return fill
+
+# Fill SUBPHYLUM only where NCBI gave none. An NCBI value is never overwritten.
+# Most specific rule wins: (PHYLUM, CLASS) before (PHYLUM, '').
+fill = load_subphylum_fill(args.subphylum_fill)
+ip, ic, isub = (newoutcol2num[c] for c in ("PHYLUM", "CLASS", "SUBPHYLUM"))
+n_filled = 0
+still_empty = {}
+for row in rows.values():
+    if row[isub]:
+        continue
+    sub = fill.get((row[ip], row[ic])) or fill.get((row[ip], ''))
+    if sub:
+        row[isub] = sub
+        n_filled += 1
+    else:
+        still_empty[(row[ip], row[ic])] = still_empty.get((row[ip], row[ic]), 0) + 1
+print("[subphylum-fill] {} rules from {}; filled {} rows; {} rows still have no SUBPHYLUM".format(
+    len(fill), args.subphylum_fill, n_filled, sum(still_empty.values())), file=sys.stderr)
+for (phylum, cls), n in sorted(still_empty.items(), key=lambda x: -x[1]):
+    print("[subphylum-fill]   unresolved: PHYLUM={!r} CLASS={!r} n={}".format(phylum, cls, n), file=sys.stderr)
 
 for row in rows.values():
     csvout.writerow(row)

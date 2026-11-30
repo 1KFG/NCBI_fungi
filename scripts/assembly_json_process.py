@@ -83,6 +83,16 @@ SUPPRESS_IN_FAVOR_OF = {
     "GCA_021556655.1": "GCA_021556665.1",
 }
 
+# New assemblies of a strain whose old GCF_ record is also kept in the master
+# list. Each gets its own dedup key (the accession is added to the key), so the
+# GCF_ winner rule does not drop it. Only these accessions are affected.
+#   GCA_056248035.1 Pb18 (PRJNA1417289, SAMN54992056) vs GCF_000150735.1 (SAMN02953720)
+#   GCA_056247775.1 Pb01 (PRJNA1417289, SAMN54992064) vs GCF_000150705.2 (SAMN02953719)
+KEEP_ALONGSIDE_GCF = {
+    "GCA_056248035.1",
+    "GCA_056247775.1",
+}
+
 
 def preferred_winner(prev_row, new_row):
     """Resolve SUPPRESS_IN_FAVOR_OF between two candidate rows for the same key.
@@ -99,6 +109,47 @@ def preferred_winner(prev_row, new_row):
     return None
 
 
+def haplotype_role(assembly):
+    """'hap1' / 'hap2' for one half of a haplotype-resolved pair, else ''.
+
+    NCBI lists the PARTNER in assembly_info.linked_assemblies, so a record whose
+    link says the partner is 'haplotype_2' is itself haplotype 1, and vice versa.
+    Principal/alternate pseudohaplotype pairs are not handled here.
+    Each haplotype is a separate genome, so the role is part of the dedup key
+    below; without it two haplotypes with the same species+strain (usually an
+    empty strain) collapse to one row.
+    """
+    for link in assembly.get('assembly_info', {}).get('linked_assemblies') or []:
+        t = link.get('assembly_type')
+        if t == 'haplotype_2':
+            return 'hap1'
+        if t == 'haplotype_1':
+            return 'hap2'
+    return ''
+
+
+def iter_reports(text):
+    """Yield the records of the top-level "reports" array one at a time.
+
+    json.load() of the full datasets JSON (about 83 MB, 27,000 records) builds
+    every record as Python objects at once and needs several times the file size
+    in memory. That is enough to be killed on a memory-limited login node. This
+    decodes one record at a time, so peak memory is about the size of the file text.
+    """
+    dec = json.JSONDecoder()
+    m = re.search(r'"reports"\s*:\s*\[', text)
+    if not m:
+        sys.exit('ERROR: no "reports" array in input JSON')
+    i = m.end()
+    while True:
+        while text[i] in ' \n\r\t,':
+            i += 1
+        if text[i] == ']':
+            return
+        obj, i = dec.raw_decode(text, i)
+        yield obj
+
+
 parser = argparse.ArgumentParser(description="NCBI Datasets Genomes Process.",
                                  epilog="Generate by running. ./datasets summary genome taxon fungi > ncbi_accessions.json")
 parser.add_argument('--infile', dest='infile', default="ncbi_accessions.json",
@@ -113,15 +164,21 @@ parser.add_argument('--verbose','-v',dest='verbose',default=False, action='store
 parser.add_argument('--all-categories', dest='all_categories', default=False, action='store_true',
                     help="Include all assemblies regardless of refseq_category (default: reference genome only)")
 
+parser.add_argument('--dropped-report', dest='dropped_report', default=None,
+                    help="Write a TSV of every record the (species, strain, haplotype) dedup dropped, "
+                         "with the assembly that won and whether both come from the same BioSample")
+
 args = parser.parse_args()
 
 with open(args.infile, "r",encoding="utf-8") as jsonin, open(args.outfile,"w",newline='') as outcsv:
-    data = json.load(jsonin)
+    jsontext = jsonin.read()
     outcsvtbl = csv.writer(outcsv,dialect="unix",quoting=csv.QUOTE_MINIMAL)
-    outcsvtbl.writerow(['ACCESSION','SPECIES','STRAIN','NCBI_TAXID','BIOPROJECT','ASM_LENGTH','N50','ASM_NAME','ASM_FOLDER'])
+    outcsvtbl.writerow(['ACCESSION','SPECIES','STRAIN','NCBI_TAXID','BIOPROJECT','ASM_LENGTH','N50','ASM_NAME','ASM_FOLDER','HAPLOTYPE'])
     rows = {}
+    dropped = []   # (key, loser_row) for every record the dedup below discards
+    meta = {}      # accession -> (biosample, is_alternate_pseudohaplotype)
 
-    for assembly in data['reports']:
+    for assembly in iter_reports(jsontext):
         if args.verbose:
             json_formatted_str = json.dumps(assembly, indent=2)
             print(json_formatted_str)
@@ -173,20 +230,51 @@ with open(args.infile, "r",encoding="utf-8") as jsonin, open(args.outfile,"w",ne
         # trailing sequence-file extension so the folder isn't named like a file.
         asm_folder = sanitize_folder_name(
             "{}_{}".format(accession, strip_seq_extension(assembly_name)))
+        hap = haplotype_role(assembly)
         row = [accession, species, strain, taxid,
-               ";".join(sorted(bioprojects)), seqlength, n50, assembly_name, asm_folder]
-        # prefer GCF_ (RefSeq) over GCA_ when the same species+strain has multiple assemblies
-        key = (species, strain)
+               ";".join(sorted(bioprojects)), seqlength, n50, assembly_name, asm_folder, hap]
+        # prefer GCF_ (RefSeq) over GCA_ when the same species+strain has multiple assemblies.
+        # The haplotype role is part of the key so hap1 and hap2 are both kept.
+        key = (species, strain, hap) + ((accession,) if accession in KEEP_ALONGSIDE_GCF else ())
+        biosample = assembly['assembly_info'].get('biosample')
+        biosample = biosample.get('accession', '') if isinstance(biosample, dict) else ''
+        alternate = any(l.get('assembly_type') == 'principal_pseudohaplotype_of_diploid'
+                        for l in (assembly['assembly_info'].get('linked_assemblies') or []))
+        meta[accession] = (biosample, alternate)
         prev = rows.get(key)
         if prev is None:
             rows[key] = row
         else:
             winner = preferred_winner(prev, row)
             if winner is not None:
+                loser = row if winner is prev else prev
                 rows[key] = winner
             elif accession.startswith("GCF_") and not prev[0].startswith("GCF_"):
+                loser = prev
                 rows[key] = row
+            else:
+                loser = row
+            dropped.append((key, loser))
         if args.verbose:
             print(rows[key])
     for key in sorted(rows.keys()):
         outcsvtbl.writerow(rows[key])
+
+    if args.dropped_report:
+        # The winner of a key can change after a record is dropped, so resolve it at the end.
+        with open(args.dropped_report, "w", newline='') as rep:
+            w = csv.writer(rep, delimiter='\t', lineterminator='\n')
+            w.writerow(['ACCESSION', 'SPECIES', 'STRAIN', 'HAPLOTYPE', 'BIOSAMPLE', 'ASM_NAME',
+                        'ASM_LENGTH', 'N50', 'KEPT_ACCESSION', 'KEPT_BIOSAMPLE', 'KEPT_ASM_NAME',
+                        'CATEGORY', 'ALTERNATE_PSEUDOHAPLOTYPE'])
+            for key, loser in sorted(dropped, key=lambda x: (x[0], x[1][0])):
+                kept = rows[key]
+                bs, alt = meta[loser[0]]
+                kept_bs = meta[kept[0]][0]
+                same = bool(bs) and bs == kept_bs
+                category = ('empty_strain' if not key[1] else 'named_strain') + \
+                           ('|same_biosample' if same else '|different_biosample')
+                w.writerow([loser[0], loser[1], loser[2], loser[9], bs, loser[7], loser[5], loser[6],
+                            kept[0], kept_bs, kept[7], category, 'yes' if alt else ''])
+        print("dropped by dedup: {} records -> {}".format(len(dropped), args.dropped_report),
+              file=sys.stderr)

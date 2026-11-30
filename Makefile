@@ -12,7 +12,9 @@ TAXONKIT_DIR   := tmp/taxa
 ACCESSIONS_JSON := lib/ncbi_accessions.json
 ACCESSIONS_CSV  := lib/ncbi_accessions.csv
 TAXONOMY_CSV    := lib/ncbi_accessions_taxonomy.csv
-ASM_DIR         := source/NCBI_ASM
+SUBPHYLUM_FILL  := lib/subphylum_fill.csv
+DROPPED_REPORT  := lib/dropped_by_dedup.tsv
+ASM_DIR        := source/NCBI_ASM
 STATS_CSV       := assembly_stats.csv
 
 .PHONY: all help init download compress genomes stats gffdb clean \
@@ -58,12 +60,14 @@ $(ACCESSIONS_JSON):
 	if [ ! -s $@.tmp ]; then echo "ERROR: $@ download produced empty output" >&2; rm -f $@.tmp; exit 1; fi
 	mv $@.tmp $@
 
-$(ACCESSIONS_CSV): $(ACCESSIONS_JSON)
-	scripts/assembly_json_process.py --all-categories --infile $< --outfile $@
+$(ACCESSIONS_CSV): $(ACCESSIONS_JSON) scripts/assembly_json_process.py
+	scripts/assembly_json_process.py --all-categories --infile $< --outfile $@ \
+	    --dropped-report $(DROPPED_REPORT)
 
-$(TAXONOMY_CSV): $(ACCESSIONS_CSV) $(TAXONKIT_DIR)/nodes.dmp
+$(TAXONOMY_CSV): $(ACCESSIONS_CSV) $(TAXONKIT_DIR)/nodes.dmp $(SUBPHYLUM_FILL) scripts/add_taxonomy.py
 	scripts/add_taxonomy.py --infile $< --outfile $@ \
-	    --taxonkit taxonkit --taxonkitdir $(TAXONKIT_DIR) --cpu $(CPU)
+	    --taxonkit taxonkit --taxonkitdir $(TAXONKIT_DIR) --cpu $(CPU) \
+	    --subphylum-fill $(SUBPHYLUM_FILL)
 
 # ---------------------------------------------------------------------------
 # Download assemblies (GNU parallel over accession rows)
