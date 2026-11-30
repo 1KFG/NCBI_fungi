@@ -64,8 +64,8 @@ GCA_987566535.1_gfAgaLang1.hap1.1,264965,Agaricus langei,,Basidiomycota,Agaricom
 GCA_987563255.1_gfAgaLang1.hap2.1,264965,Agaricus langei,,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Agaricaceae,Agaricus,Agaricus langei
 GCA_022315185.1_ASM2231518v1,1550288,Agaricus sinodeliciosus,ZRL20160001-S65,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Agaricaceae,Agaricus,Agaricus sinodeliciosus
 GCA_029945375.1_Asub-V01,87252,Agaricus subrufescens,ABL 49,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Agaricaceae,Agaricus,Agaricus subrufescens
-GCA_029232285.1_Ca_Agmasoma_carcini_1,2984836,Agmasoma carcini nom. nud.,v1,Microsporidia,Microsporidiomycotina,,,,Thelohaniidae,Agmasoma,Agmasoma carcini nom. nud.
-GCA_029231695.1_Cm_Agmasoma_carcini_1,2984836,Agmasoma carcini nom. nud.,v2,Microsporidia,Microsporidiomycotina,,,,Thelohaniidae,Agmasoma,Agmasoma carcini nom. nud.
+GCA_029232285.1_Ca_Agmasoma_carcini_1,2984836,Agmasoma carcini nom. nud.,v1,Microsporidia,,,,,Thelohaniidae,Agmasoma,Agmasoma carcini nom. nud.
+GCA_029231695.1_Cm_Agmasoma_carcini_1,2984836,Agmasoma carcini nom. nud.,v2,Microsporidia,,,,,Thelohaniidae,Agmasoma,Agmasoma carcini nom. nud.
 GCA_041475395.1_ASM4147539v1,180424,Agroathelia delphinii,SD,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Amylocorticiales,Amylocorticiaceae,Agroathelia,Agroathelia delphinii
 GCA_036172465.1_UNINA_Arolf_CCF1,39291,Agroathelia rolfsii,CCF1,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Amylocorticiales,Amylocorticiaceae,Agroathelia,Agroathelia rolfsii
 GCA_018343915.1_ASM1834391v1,39291,Agroathelia rolfsii,GP3,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Amylocorticiales,Amylocorticiaceae,Agroathelia,Agroathelia rolfsii
@@ -121,7 +121,7 @@ GCA_020081605.1_ASM2008160v1,1859699,Albifimbria verrucaria,IMI 368023,Ascomycot
 GCA_021442215.1_ASM2144221v1,1859699,Albifimbria verrucaria,Mv01,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Stachybotryaceae,Albifimbria,Albifimbria verrucaria
 GCA_051623215.1_EHU_AYaman_Ill_Nano,1635095,Albophoma yamanashiensis,EHU_M98,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Ophiocordycipitaceae,Albophoma,Albophoma yamanashiensis
 GCA_001600555.1_JCM_11844_assembly_v001,1635095,Albophoma yamanashiensis,JCM 11844,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Ophiocordycipitaceae,Albophoma,Albophoma yamanashiensis
-GCA_043388365.1_UoE_Agrylli_1,3367401,Albopleistophora grylli,EB-2024a,Microsporidia,Microsporidiomycotina,,,,Pleistophoridae,Albopleistophora,Albopleistophora grylli
+GCA_043388365.1_UoE_Agrylli_1,3367401,Albopleistophora grylli,EB-2024a,Microsporidia,,,,,Pleistophoridae,Albopleistophora,Albopleistophora grylli
 GCA_905337325.1_GTX0161_lecanoromycete,1903189,Alectoria fallacina,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Alectoria,Alectoria fallacina
 GCA_964257205.1_private_VT19_concoct_bin.7,111641,Alectoria ochroleuca,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Alectoria,Alectoria ochroleuca
 GCA_964255965.1_private_X12_concoct_bin.4,111643,Alectoria sarmentosa,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Alectoria,Alectoria sarmentosa
@@ -132,9 +132,9 @@ GCA_030581615.1_ASM3058161v1,27309,Alloascoidea africana,NRRL Y-6762-3,Ascomycot
 GCA_001600815.1_JCM_7604_assembly_v001,54196,Alloascoidea hylecoeti,JCM 7604,Ascomycota,Saccharomycotina,Alloascoideomycetes,,Alloascoideales,Alloascoideaceae,Alloascoidea,Alloascoidea hylecoeti
 GCA_030555715.1_ASM3055571v1,54196,Alloascoidea hylecoeti,NRRL Y-17634,Ascomycota,Saccharomycotina,Alloascoideomycetes,,Alloascoideales,Alloascoideaceae,Alloascoidea,Alloascoidea hylecoeti
 GCA_030565225.1_ASM3056522v1,1936035,Allodekkera sacchari,CBS 14167,Ascomycota,Saccharomycotina,Pichiomycetes,,Pichiales,Pichiaceae,Allodekkera,Allodekkera sacchari
-GCA_027604705.1_ASM2760470v1,64504,Allomyces arbusculus,Burma 1F,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces arbusculus
-GCA_027604645.1_ASM2760464v1,64505,Allomyces javanicus,California 12,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces javanicus
-GCA_000151295.1_A_macrogynus_V3,578462,Allomyces macrogynus ATCC 38327,ATCC 38327,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces macrogynus
+GCA_027604705.1_ASM2760470v1,64504,Allomyces arbusculus,Burma 1F,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces arbusculus
+GCA_027604645.1_ASM2760464v1,64505,Allomyces javanicus,California 12,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces javanicus
+GCA_000151295.1_A_macrogynus_V3,578462,Allomyces macrogynus ATCC 38327,ATCC 38327,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Allomyces,Allomyces macrogynus
 GCA_058321855.1_ASM5832185v1,3699109,Alloperoneutypa sp. GZCC 26-0136,GZCC 26-0136,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Diatrypaceae,Alloperoneutypa,Alloperoneutypa sp. GZCC 26-0136
 GCA_053542345.1_ASM5354234v1,1111114,Alternaria alstroemeriae,L6,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Alternaria,Alternaria alstroemeriae
 GCA_037044435.1_ASM3704443v1,1111114,Alternaria alstroemeriae,LH_A124,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Alternaria,Alternaria alstroemeriae
@@ -454,7 +454,7 @@ GCA_022609215.1_ASM2260921v1,216836,Alternaria triticina,CBS 763.84,Ascomycota,P
 GCA_040583995.1_DAOMC238612_v1,216836,Alternaria triticina,DAOMC238612,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Alternaria,Alternaria triticina
 GCF_023758065.1_ASM2375806v1,1187951,Alternaria ventricosa,BMP 2768,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Alternaria,Alternaria ventricosa
 GCF_023758015.1_ASM2375801v1,566460,Alternaria viburni,BMP 2772,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Alternaria,Alternaria viburni
-GCA_030386735.1_Fv_Alternosema1,3037678,Alternosema astaquatica,1,Microsporidia,Microsporidiomycotina,,,,,Alternosema,Alternosema astaquatica
+GCA_030386735.1_Fv_Alternosema1,3037678,Alternosema astaquatica,1,Microsporidia,,,,,,Alternosema,Alternosema astaquatica
 GCA_026054675.1_ASM2605467v1,91480,Alyxoria varia,Spribille s.n. 20.09.2020-TS-e1968,Ascomycota,Pezizomycotina,Arthoniomycetes,,Arthoniales,Lecanographaceae,Alyxoria,Alyxoria varia
 GCA_001983365.1_ASM198336v1,87325,Amanita bisporigera,Ingham01,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Amanitaceae,Amanita,Amanita bisporigera
 GCA_001691785.3_ASM169178v3,1457509,Amanita brunnescens Koide BX004,Koide BX004,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Amanitaceae,Amanita,Amanita brunnescens
@@ -486,19 +486,19 @@ GCA_001430945.1_ASM143094v1,89421,Amauroascus niger,UAMH 3544,Ascomycota,Pezizom
 GCA_001430935.1_ASM143093v1,2074759,Amauroascus verrucosus,UAMH 3576,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Onygenaceae,Amauroascus,Amauroascus verrucosus
 GCA_910591945.1_Ambispora_gerdemannii_MT106,144530,Ambispora gerdemannii,MT106,Glomeromycota,Glomeromycotina,Glomeromycetes,,Archaeosporales,Ambisporaceae,Ambispora,Ambispora gerdemannii
 GCA_910591765.1_Ambispora_leptoticha_FL130A,144679,Ambispora leptoticha,FL130A,Glomeromycota,Glomeromycotina,Glomeromycetes,,Archaeosporales,Ambisporaceae,Ambispora,Ambispora leptoticha
-GCA_985805875.1_idMegDoli1.microsporidian_1.1,3417507,Amblyosporidae sp. gmOTU1 NHMUK015059140,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 NHMUK015059140
-GCA_985568015.1_idNerComm1.microsporidian_1.1,3417508,Amblyosporidae sp. gmOTU1 Ox002245,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002245
-GCA_985568215.1_iuLoeVari1.microsporidian_1.hap3.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
-GCA_985568275.1_iuLoeVari1.microsporidian_1.hap1.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
-GCA_985568185.1_iuLoeVari1.microsporidian_1.hap2.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
-GCA_986199865.1_ilAceEphe1.microsporidian_1.1,3417516,Amblyosporidae sp. gmOTU10 Ox001727,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU10 Ox001727
-GCA_984766085.1_idDelPlat3.microsporidian_1.1_alternate_haplotypes,3417509,Amblyosporidae sp. gmOTU2 SAN22000470,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000470
-GCA_985568205.1_idTanUsma1.microsporidian_1.1,3417512,Amblyosporidae sp. gmOTU2 SAN22000472,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000472
-GCA_985568115.1_idDelPlat4.microsporidian_1.1,3417510,Amblyosporidae sp. gmOTU2 SAN22000475,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000475
-GCA_985809255.1_idLucSpea1.microsporidian_1.1,3417513,Amblyosporidae sp. gmOTU2 SAN22000477,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000477
-GCA_985568025.1_idDelPlat5.microsporidian_1.1_alternate_haplotypes,3417511,Amblyosporidae sp. gmOTU2 SAN22000478,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000478
-GCA_985568195.1_iiMysAzur1.microsporidian_1.1_alternate_haplotypes,3417514,Amblyosporidae sp. gmOTU8 NHMUK014451618,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU8 NHMUK014451618
-GCA_985568005.1_idChiSpeb1.microsporidian_1.1,3417515,Amblyosporidae sp. gmOTU9 SAN22000474,,Microsporidia,Microsporidiomycotina,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU9 SAN22000474
+GCA_985805875.1_idMegDoli1.microsporidian_1.1,3417507,Amblyosporidae sp. gmOTU1 NHMUK015059140,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 NHMUK015059140
+GCA_985568015.1_idNerComm1.microsporidian_1.1,3417508,Amblyosporidae sp. gmOTU1 Ox002245,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002245
+GCA_985568215.1_iuLoeVari1.microsporidian_1.hap3.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
+GCA_985568275.1_iuLoeVari1.microsporidian_1.hap1.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
+GCA_985568185.1_iuLoeVari1.microsporidian_1.hap2.1,3417506,Amblyosporidae sp. gmOTU1 Ox002633,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU1 Ox002633
+GCA_986199865.1_ilAceEphe1.microsporidian_1.1,3417516,Amblyosporidae sp. gmOTU10 Ox001727,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU10 Ox001727
+GCA_984766085.1_idDelPlat3.microsporidian_1.1_alternate_haplotypes,3417509,Amblyosporidae sp. gmOTU2 SAN22000470,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000470
+GCA_985568205.1_idTanUsma1.microsporidian_1.1,3417512,Amblyosporidae sp. gmOTU2 SAN22000472,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000472
+GCA_985568115.1_idDelPlat4.microsporidian_1.1,3417510,Amblyosporidae sp. gmOTU2 SAN22000475,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000475
+GCA_985809255.1_idLucSpea1.microsporidian_1.1,3417513,Amblyosporidae sp. gmOTU2 SAN22000477,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000477
+GCA_985568025.1_idDelPlat5.microsporidian_1.1_alternate_haplotypes,3417511,Amblyosporidae sp. gmOTU2 SAN22000478,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU2 SAN22000478
+GCA_985568195.1_iiMysAzur1.microsporidian_1.1_alternate_haplotypes,3417514,Amblyosporidae sp. gmOTU8 NHMUK014451618,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU8 NHMUK014451618
+GCA_985568005.1_idChiSpeb1.microsporidian_1.1,3417515,Amblyosporidae sp. gmOTU9 SAN22000474,,Microsporidia,,,,,Amblyosporidae,,Amblyosporidae sp. gmOTU9 SAN22000474
 GCA_030294605.1_ASM3029460v1,573041,Ambrosiella beaveri,CBS 121753,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Ambrosiella,Ambrosiella beaveri
 GCA_058224455.1_ASM5822445v1,1906498,Ambrosiella cleistominuta,Amcle1,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Ambrosiella,Ambrosiella cleistominuta
 GCA_017139545.1_ASM1713954v1,1906498,Ambrosiella cleistominuta,CBS 141682,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Ambrosiella,Ambrosiella cleistominuta
@@ -526,10 +526,10 @@ GCA_003707895.3_ASM370789v3,489716,Ambrosiozyma pseudovanderkliftii,NRRL Y-63632
 GCA_003705225.2_ASM370522v2,489717,Ambrosiozyma vanderkliftii,NRRL Y-63633,Ascomycota,Saccharomycotina,Pichiomycetes,,Pichiales,Pichiaceae,Ambrosiozyma,Ambrosiozyma vanderkliftii
 GCA_004802645.1_ASM480264v1,1934353,Amesomyces nigricolor,F5,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Amesomyces,Amesomyces nigricolor
 GCA_010015725.1_Amnli1,1392246,Amniculicola lignicola CBS 123094,CBS 123094,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Amniculicolaceae,Amniculicola,Amniculicola lignicola
-GCA_023515795.1_ASM2351579v1,1498855,Amoeboaphelidium occidentale,FD01,Aphelidiomycota,Aphelidiomycotina,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium occidentale
-GCA_023515745.1_ASM2351574v1,1243177,Amoeboaphelidium protococcarum,FD95,Aphelidiomycota,Aphelidiomycotina,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium protococcarum
-GCA_023515725.1_ASM2351572v1,1243177,Amoeboaphelidium protococcarum,X5,Aphelidiomycota,Aphelidiomycotina,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium protococcarum
-GCA_018985225.1_ASM1898522v1,2109901,Amoeboradix gromovi,X-113,Sanchytriomycota,Sanchytriomycotina,Sanchytriomycetes,,Sanchytriales,Sanchytriaceae,Amoeboradix,Amoeboradix gromovi
+GCA_023515795.1_ASM2351579v1,1498855,Amoeboaphelidium occidentale,FD01,Aphelidiomycota,,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium occidentale
+GCA_023515745.1_ASM2351574v1,1243177,Amoeboaphelidium protococcarum,FD95,Aphelidiomycota,,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium protococcarum
+GCA_023515725.1_ASM2351572v1,1243177,Amoeboaphelidium protococcarum,X5,Aphelidiomycota,,Aphelidea,,,,Amoeboaphelidium,Amoeboaphelidium protococcarum
+GCA_018985225.1_ASM1898522v1,2109901,Amoeboradix gromovi,X-113,Sanchytriomycota,,Sanchytriomycetes,,Sanchytriales,Sanchytriaceae,Amoeboradix,Amoeboradix gromovi
 GCA_018167515.1_ASM1816751v1,5101,Amorphotheca resinae,KUC3009,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Amorphothecaceae,Amorphotheca,Amorphotheca resinae
 GCA_001270345.1_ASM127034v1,5101,Amorphotheca resinae,ZN1,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Amorphothecaceae,Amorphotheca,Amorphotheca resinae
 GCF_003019875.1_Amore1,857342,Amorphotheca resinae ATCC 22711,ATCC 22711,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Amorphothecaceae,Amorphotheca,Amorphotheca resinae
@@ -537,7 +537,7 @@ GCA_018398575.1_ASM1839857v1,50730,Ampelomyces quisqualis,BRIP 72107,Ascomycota,
 GCA_010094095.1_Ampqui1,50730,Ampelomyces quisqualis,HMLAC05119,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Ampelomyces,Ampelomyces quisqualis
 GCA_052029495.1_ASM5202949v1,3373175,Ampelomyces sp. BRIP 72102,BRIP 72102,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Ampelomyces,Ampelomyces sp. BRIP 72102
 GCA_051944865.1_ASM5194486v1,3127925,Ampelomyces sp. BRIP_72097,BRIP_72097,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Ampelomyces,Ampelomyces sp. BRIP_72097
-GCA_001875675.1_ASM187567v1,1866961,Amphiamblys sp. WSBS2006,WSBS2006,Microsporidia,Microsporidiomycotina,,,,Amphiacanthidae,Amphiamblys,Amphiamblys sp. WSBS2006
+GCA_001875675.1_ASM187567v1,1866961,Amphiamblys sp. WSBS2006,WSBS2006,Microsporidia,,,,,Amphiacanthidae,Amphiamblys,Amphiamblys sp. WSBS2006
 GCF_050947745.1_ASM5094774v1,37994,Amphichorda felina,45539,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Bionectriaceae,Amphichorda,Amphichorda felina
 GCA_051527895.1_YNP11,37994,Amphichorda felina,DSM 4678,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Bionectriaceae,Amphichorda,Amphichorda felina
 GCA_051527935.1_YNP10,37994,Amphichorda felina,MB116173,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Bionectriaceae,Amphichorda,Amphichorda felina
@@ -550,14 +550,14 @@ GCA_022376435.1_Amylap1_1,202700,Amylocystis lapponica,SKaAmylap13,Basidiomycota
 GCA_036971615.1_ASM3697161v1,1333629,Amyloporia xantha,YAFMF0618,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Adustoporiaceae,Amyloporia,Amyloporia xantha
 GCA_012932865.1_ASM1293286v1,103385,Amylostereum areolatum,HG-01,Basidiomycota,Agaricomycotina,Agaricomycetes,,Russulales,Stereaceae,Amylostereum,Amylostereum areolatum
 GCA_022385825.1_Amycha1,55340,Amylostereum chailletii,DWAch2,Basidiomycota,Agaricomycotina,Agaricomycetes,,Russulales,Stereaceae,Amylostereum,Amylostereum chailletii
-GCA_002104895.1_Anaeromyces_sp._S4_v1.0,1754192,Anaeromyces robustus,S4,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Anaeromyces,Anaeromyces robustus
+GCA_002104895.1_Anaeromyces_sp._S4_v1.0,1754192,Anaeromyces robustus,S4,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Anaeromyces,Anaeromyces robustus
 GCA_062043556.1_Ancylistes_closterii_1.0,3104263,Ancylistes closterii,KS117,Entomophthoromycota,Entomophthoromycotina,Entomophthoromycetes,,Entomophthorales,Ancylistaceae,Ancylistes,Ancylistes closterii
 GCA_045281415.1_ASM4528141v1,213319,Anguillospora crassa,DSM 105023,Ascomycota,Pezizomycotina,,,,,Anguillospora,Anguillospora crassa
 GCA_062070544.1_ASM62070544v1,529478,Anisogramma anomala,OR-Ennis-d,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Diaporthales,Gnomoniaceae,Anisogramma,Anisogramma anomala
 GCA_038502455.1_ASM3850245v1,529478,Anisogramma anomala,OR1,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Diaporthales,Gnomoniaceae,Anisogramma,Anisogramma anomala
-GCA_000313815.1_ASM31381v1,67680,Anncaliia algerae,Undeen,Microsporidia,Microsporidiomycotina,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
-GCA_000385855.2_Annc_alge_PRA109_V4,1240240,Anncaliia algerae PRA109,PRA109,Microsporidia,Microsporidiomycotina,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
-GCA_000385875.2_Annc_alge_insect_USDA_JJB_V2,1288291,Anncaliia algerae PRA339,PRA339,Microsporidia,Microsporidiomycotina,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
+GCA_000313815.1_ASM31381v1,67680,Anncaliia algerae,Undeen,Microsporidia,,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
+GCA_000385855.2_Annc_alge_PRA109_V4,1240240,Anncaliia algerae PRA109,PRA109,Microsporidia,,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
+GCA_000385875.2_Annc_alge_insect_USDA_JJB_V2,1288291,Anncaliia algerae PRA339,PRA339,Microsporidia,,,,,Tubulinosematidae,Anncaliia,Anncaliia algerae
 GCA_963924275.1_CBS149473_assembly,327058,Annulohypoxylon annulatum,CBS 149473,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Hypoxylaceae,Annulohypoxylon,Annulohypoxylon annulatum
 GCA_022836615.1_Annbov1,326617,Annulohypoxylon bovei var. microspora,CBS 124037,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Hypoxylaceae,Annulohypoxylon,Annulohypoxylon bovei
 GCF_022496945.1_Annmae1,1927788,Annulohypoxylon maeteangense,CBS 123835,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Hypoxylaceae,Annulohypoxylon,Annulohypoxylon maeteangense
@@ -580,7 +580,7 @@ GCA_046718355.1_ASM4671835v1,1628683,Anthracina ramosa,CGMCC 3.16372,Ascomycota,
 GCA_014826065.1_ASM1482606v1,249478,Anthracocystis panici-leucophaei,SPL10,Basidiomycota,Ustilaginomycotina,Ustilaginomycetes,,Ustilaginales,Ustilaginaceae,Anthracocystis,Anthracocystis panici-leucophaei
 GCA_928724745.1_BRIP_26904_a,882916,Anthracocystis setariae,BRIP 26904 a,Basidiomycota,Ustilaginomycotina,Ustilaginomycetes,,Ustilaginales,Ustilaginaceae,Anthracocystis,Anthracocystis setariae
 GCA_928858565.1_RK031,1134040,Anthracocystis walkeri,RK 031,Basidiomycota,Ustilaginomycotina,Ustilaginomycetes,,Ustilaginales,Ustilaginaceae,Anthracocystis,Anthracocystis walkeri
-GCA_007674295.1_ASM767429v1,278021,Antonospora locustae,CLX,Microsporidia,Microsporidiomycotina,,,,,Antonospora,Antonospora locustae
+GCA_007674295.1_ASM767429v1,278021,Antonospora locustae,CLX,Microsporidia,,,,,,Antonospora,Antonospora locustae
 GCA_004802725.1_ASM480272v1,2447956,Antrodiella citrinella,DSM 108506,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Steccherinaceae,Antrodiella,Antrodiella citrinella
 GCA_964254895.1_public_SRR14722132_metabat2_bin.8,315933,Anzia colpodes,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Anzia,Anzia colpodes
 GCA_015345905.1_ASM1534590v1,2592879,Aotearoamyces nothofagi,ICMP 21868,Ascomycota,Pezizomycotina,Leotiomycetes,,Leotiales,Tympanidaceae,Aotearoamyces,Aotearoamyces nothofagi
@@ -593,7 +593,7 @@ GCA_059328735.1_NRL_VPCI_AV8,180776,Aphanoascus verrucosus,AV8,Ascomycota,Pezizo
 GCA_059328725.1_NRL_VPCI_AV9,180776,Aphanoascus verrucosus,AV9,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Onygenaceae,Aphanoascus,Aphanoascus verrucosus
 GCA_014839905.1_ASM1483990v1,180776,Aphanoascus verrucosus,IHEM 4434,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Onygenaceae,Aphanoascus,Aphanoascus verrucosus
 GCA_029218145.1_ASM2921814v1,12942,Aphanocladium album,MX95,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,,Aphanocladium,Aphanocladium album
-GCA_036784855.1_ZIN_Aphins_1.0,2782525,Aphelidium insulamus,X-133,Aphelidiomycota,Aphelidiomycotina,Aphelidea,,,Aphelidiaceae,Aphelidium,Aphelidium insulamus
+GCA_036784855.1_ZIN_Aphins_1.0,2782525,Aphelidium insulamus,X-133,Aphelidiomycota,,Aphelidea,,,Aphelidiaceae,Aphelidium,Aphelidium insulamus
 GCA_030549205.1_Apibac1,314023,Apiosordaria backusii,CBS 540.89,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Lasiosphaeriaceae,Apiosordaria,Apiosordaria backusii
 GCA_039105305.1_ASM3910530v1,335852,Apiospora arundinis,AAU 773,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Apiosporaceae,Apiospora,Apiospora arundinis
 GCA_037075025.1_ASM3707502v1,335852,Apiospora arundinis,CBS 124788,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Apiosporaceae,Apiospora,Apiospora arundinis
@@ -672,7 +672,7 @@ GCA_062058161.1_ASM62058161v1,79815,Arcopilus aureus,CTG-02,Ascomycota,Pezizomyc
 GCA_054372435.1_ASM5437243v1,79815,Arcopilus aureus,MB-11,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Arcopilus,Arcopilus aureus
 GCA_062024537.1_ASM62024537v1,3895882,Arcopilus sp. AEH-0059,AEH-0059,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Arcopilus,Arcopilus sp. AEH-0059
 GCA_059794325.1_ASM5979432v1,172608,Arctoparmelia centrifuga,Wedin 9557 S_MAF-Lich,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Arctoparmelia,Arctoparmelia centrifuga
-GCA_056822185.1_ASM5682218v1,3157660,Areospora rohanae,ARG002,Microsporidia,Microsporidiomycotina,,,,Areosporiidae,Areospora,Areospora rohanae
+GCA_056822185.1_ASM5682218v1,3157660,Areospora rohanae,ARG002,Microsporidia,,,,,Areosporiidae,Areospora,Areospora rohanae
 GCA_052323795.1_ASM5232379v1,2074774,Aristastoma oeconomicum,CBS 104.47,Ascomycota,,,,,,Aristastoma,Aristastoma oeconomicum
 GCA_022818075.1_ASM2281807v1,1156164,Armillaria altimontana,837-10,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Physalacriaceae,Armillaria,Armillaria altimontana
 GCA_013427175.2_ASM1342717v2,47425,Armillaria borealis,AB13-TR4-IP16,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Physalacriaceae,Armillaria,Armillaria borealis
@@ -2498,8 +2498,8 @@ GCA_001307345.1_ASM130734v1,357447,Aspergillus westerdijkiae,CBS 112803,Ascomyco
 GCA_026259865.1_ASM2625986v1,357447,Aspergillus westerdijkiae,GW-2021,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Eurotiales,Aspergillaceae,Aspergillus,Aspergillus westerdijkiae
 GCA_019976475.1_ASM1997647v1,357447,Aspergillus westerdijkiae,IBT 35663,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Eurotiales,Aspergillaceae,Aspergillus,Aspergillus westerdijkiae
 GCA_964257315.1_public_SRR14721980_metabat2_bin.4,471837,Aspicilia laevata,,Ascomycota,Pezizomycotina,Lecanoromycetes,Ostropomycetidae,Pertusariales,Megasporaceae,Aspicilia,Aspicilia laevata
-GCA_014805555.1_ASM1480555v1,164912,Astathelohania contejeani,T1,Microsporidia,Microsporidiomycotina,,,,Astathelohaniidae,Astathelohania,Astathelohania contejeani
-GCA_060595855.1_Asta_p_001,3787097,Astathelohania sp. CES2502_01,CES2502_01,Microsporidia,Microsporidiomycotina,,,,Astathelohaniidae,Astathelohania,Astathelohania sp. CES2502_01
+GCA_014805555.1_ASM1480555v1,164912,Astathelohania contejeani,T1,Microsporidia,,,,,Astathelohaniidae,Astathelohania,Astathelohania contejeani
+GCA_060595855.1_Asta_p_001,3787097,Astathelohania sp. CES2502_01,CES2502_01,Microsporidia,,,,,Astathelohaniidae,Astathelohania,Astathelohania sp. CES2502_01
 GCA_058970535.1_ASM5897053v1,1407621,Asteromyces cruciatus,763,Ascomycota,Pezizomycotina,,,,,Asteromyces,Asteromyces cruciatus
 GCA_018850815.1_ASM1885081v1,117017,Asterophora lycoperdoides,D37,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Lyophyllaceae,Asterophora,Asterophora lycoperdoides
 GCA_018282005.1_ASM1828200v1,117018,Asterophora parasitica,AP01,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Lyophyllaceae,Asterophora,Asterophora parasitica
@@ -2798,25 +2798,25 @@ GCA_030558145.1_ASM3055814v1,683373,Barnettozyma sucrosica,CBS 11512,Ascomycota,
 GCA_030569515.1_ASM3056951v1,682598,Barnettozyma vustinii,CBS 11554,Ascomycota,Saccharomycotina,Saccharomycetes,,Phaffomycetales,Phaffomycetaceae,Barnettozyma,Barnettozyma vustinii
 GCA_041381275.1_ASM4138127v1,709514,Bartalinia pondoensis,wz03,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Sporocadaceae,Bartalinia,Bartalinia pondoensis
 GCA_055755435.1_ASM5575543v1,1230402,Basidioascus undulatus,DAOM 241956,Basidiomycota,Wallemiomycotina,Geminibasidiomycetes,,Geminibasidiales,Geminibasidiaceae,Basidioascus,Basidioascus undulatus
-GCA_000697455.1_BasHetB8920-1.0,1357690,Basidiobolus heterosporus B8920,B8920,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus heterosporus
-GCA_061228495.1_ASM6122849v1,423460,Basidiobolus meristosporus,before_final_contigs_concoct_213,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
-GCA_000697375.1_BasMerB9252-1.0,1357683,Basidiobolus meristosporus B9252,B9252,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
-GCA_002104905.1_Basme2finSC,1314790,Basidiobolus meristosporus CBS 931.73,CBS 931.73,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
-GCA_040143965.1_BranAGB5_UCR_1.0,34480,Basidiobolus ranarum,AG-B5,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus ranarum
-GCA_059548135.1_ASM5954813v1,3395435,Basidiobolus sp. ARSEF 270,ARSEF 270,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 270
-GCA_059548115.1_ASM5954811v1,3395438,Basidiobolus sp. ARSEF 9891,ARSEF 9891,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9891
-GCA_059548095.1_ASM5954809v1,3395440,Basidiobolus sp. ARSEF 9894,ARSEF 9894,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9894
-GCA_059548075.1_ASM5954807v1,3395442,Basidiobolus sp. ARSEF 9899,ARSEF 9899,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9899
-GCA_059548055.1_ASM5954805v1,3395443,Basidiobolus sp. ARSEF 9900,ARSEF 9900,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9900
-GCA_059548035.1_ASM5954803v1,3395444,Basidiobolus sp. ARSEF 9901,ARSEF 9901,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9901
-GCA_059548015.1_ASM5954801v1,3395445,Basidiobolus sp. ARSEF 9903,ARSEF 9903,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9903
-GCA_059547955.1_ASM5954795v1,3395447,Basidiobolus sp. ARSEF 9908,ARSEF 9908,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9908
-GCA_059547975.1_ASM5954797v1,3395448,Basidiobolus sp. ARSEF 9909,ARSEF 9909,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9909
-GCA_059547995.1_ASM5954799v1,3395449,Basidiobolus sp. ARSEF 9912,ARSEF 9912,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9912
-GCA_059547875.1_ASM5954787v1,3395453,Basidiobolus sp. B 8.4,B 8.4,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. B 8.4
-GCA_059547935.1_ASM5954793v1,3395450,Basidiobolus sp. MH 6.3,MH 6.3,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 6.3
-GCA_059547895.1_ASM5954789v1,3395451,Basidiobolus sp. MH 8.1,MH 8.1,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 8.1
-GCA_059547915.1_ASM5954791v1,3395452,Basidiobolus sp. MH 9.1,MH 9.1,Basidiobolomycota,Basidiobolomycotina,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 9.1
+GCA_000697455.1_BasHetB8920-1.0,1357690,Basidiobolus heterosporus B8920,B8920,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus heterosporus
+GCA_061228495.1_ASM6122849v1,423460,Basidiobolus meristosporus,before_final_contigs_concoct_213,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
+GCA_000697375.1_BasMerB9252-1.0,1357683,Basidiobolus meristosporus B9252,B9252,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
+GCA_002104905.1_Basme2finSC,1314790,Basidiobolus meristosporus CBS 931.73,CBS 931.73,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus meristosporus
+GCA_040143965.1_BranAGB5_UCR_1.0,34480,Basidiobolus ranarum,AG-B5,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus ranarum
+GCA_059548135.1_ASM5954813v1,3395435,Basidiobolus sp. ARSEF 270,ARSEF 270,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 270
+GCA_059548115.1_ASM5954811v1,3395438,Basidiobolus sp. ARSEF 9891,ARSEF 9891,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9891
+GCA_059548095.1_ASM5954809v1,3395440,Basidiobolus sp. ARSEF 9894,ARSEF 9894,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9894
+GCA_059548075.1_ASM5954807v1,3395442,Basidiobolus sp. ARSEF 9899,ARSEF 9899,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9899
+GCA_059548055.1_ASM5954805v1,3395443,Basidiobolus sp. ARSEF 9900,ARSEF 9900,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9900
+GCA_059548035.1_ASM5954803v1,3395444,Basidiobolus sp. ARSEF 9901,ARSEF 9901,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9901
+GCA_059548015.1_ASM5954801v1,3395445,Basidiobolus sp. ARSEF 9903,ARSEF 9903,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9903
+GCA_059547955.1_ASM5954795v1,3395447,Basidiobolus sp. ARSEF 9908,ARSEF 9908,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9908
+GCA_059547975.1_ASM5954797v1,3395448,Basidiobolus sp. ARSEF 9909,ARSEF 9909,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9909
+GCA_059547995.1_ASM5954799v1,3395449,Basidiobolus sp. ARSEF 9912,ARSEF 9912,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. ARSEF 9912
+GCA_059547875.1_ASM5954787v1,3395453,Basidiobolus sp. B 8.4,B 8.4,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. B 8.4
+GCA_059547935.1_ASM5954793v1,3395450,Basidiobolus sp. MH 6.3,MH 6.3,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 6.3
+GCA_059547895.1_ASM5954789v1,3395451,Basidiobolus sp. MH 8.1,MH 8.1,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 8.1
+GCA_059547915.1_ASM5954791v1,3395452,Basidiobolus sp. MH 9.1,MH 9.1,Basidiobolomycota,,Basidiobolomycetes,,Basidiobolales,Basidiobolaceae,Basidiobolus,Basidiobolus sp. MH 9.1
 GCA_001599675.1_JCM_23157_assembly_v001,89487,Basipetospora chlamydospora,JCM 23157,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,,Basipetospora,Basipetospora chlamydospora
 GCA_037040375.1_ASM3704037v1,3092710,Basipetospora sp. M8501,M8501,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,,Basipetospora,Basipetospora sp. M8501
 GCA_021031095.1_ASM2103109v1,2820138,Bathelium albidoporum,NSR34,Ascomycota,Pezizomycotina,Dothideomycetes,,Trypetheliales,Trypetheliaceae,Bathelium,Bathelium albidoporum
@@ -3240,7 +3240,7 @@ GCA_964255495.1_public_SRR14722013_metabat2_bin.2,1399639,Biatora pontica,,Ascom
 GCA_002261195.1_ASM226119v1,1938954,Bifiguratus adelaidae,AZ0501,Mucoromycota,Mucoromycotina,Endogonomycetes,,Endogonales,,Bifiguratus,Bifiguratus adelaidae
 GCA_010015655.1_Bimnz1,1447943,Bimuria novae-zelandiae CBS 107.79,CBS 107.79,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Didymosphaeriaceae,Bimuria,Bimuria novae-zelandiae
 GCA_038089175.1_TH8035-Binderoboletus-segoi,1748403,Binderoboletus segoi,G4412,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Binderoboletus,Binderoboletus segoi
-GCA_052576015.1_ASM5257601v1,478975,Binucleata daphniae,BE-OM-3,Microsporidia,Microsporidiomycotina,,,,,Binucleata,Binucleata daphniae
+GCA_052576015.1_ASM5257601v1,478975,Binucleata daphniae,BE-OM-3,Microsporidia,,,,,,Binucleata,Binucleata daphniae
 GCA_026262445.1_ASM2626244v1,102001,Bipolaris bicolor,ML9021,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Bipolaris,Bipolaris bicolor
 GCA_002286855.1_ASM228685v1,74410,Bipolaris cookei,LSLP18.3,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Bipolaris,Bipolaris cookei
 GCA_030558545.1_ASM3055854v1,2695822,Bipolaris gigantea,15JK003,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Pleosporaceae,Bipolaris,Bipolaris gigantea
@@ -3348,8 +3348,8 @@ GCA_049862355.1_ASM4986235v1,3411431,Blastobotrys sp. GZQ94Y-2,GZQ94Y-2,Ascomyco
 GCA_030674225.1_ASM3067422v1,43981,Blastobotrys terrestris,NRRL Y-17704,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Blastobotrys,Blastobotrys terrestris
 GCA_030572835.1_ASM3057283v1,2268995,Blastobotrys vanleenenianus,CBS 14902,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Blastobotrys,Blastobotrys vanleenenianus
 GCF_965637985.1_TRVA0,2268995,Blastobotrys vanleenenianus,CLIB 3782,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Blastobotrys,Blastobotrys vanleenenianus
-GCA_025349905.2_Blabri1,64508,Blastocladiella britannica,JEL711,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Blastocladiella,Blastocladiella britannica
-GCA_025594325.1_blem_2022,1313167,Blastocladiella emersonii ATCC 22665,ATCC 22665,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Blastocladiella,Blastocladiella emersonii
+GCA_025349905.2_Blabri1,64508,Blastocladiella britannica,JEL711,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Blastocladiella,Blastocladiella britannica
+GCA_025594325.1_blem_2022,1313167,Blastocladiella emersonii ATCC 22665,ATCC 22665,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Blastocladiaceae,Blastocladiella,Blastocladiella emersonii
 GCA_043229245.1_ASM4322924v1,5039,Blastomyces dermatitidis,22281,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Ajellomycetaceae,Blastomyces,Blastomyces dermatitidis
 GCA_043170745.1_ASM4317074v1,5039,Blastomyces dermatitidis,23166,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Ajellomycetaceae,Blastomyces,Blastomyces dermatitidis
 GCA_000301155.1_BD_ATCC18187_V1,946394,Blastomyces dermatitidis ATCC 18187,ATCC 18187,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Ajellomycetaceae,Blastomyces,Blastomyces dermatitidis
@@ -3862,7 +3862,7 @@ GCA_003073865.1_Cadsp1,1485229,Cadophora sp. DSE1049,DSE1049,Ascomycota,Pezizomy
 GCA_017366145.1_ASM1736614v1,2774352,Cadophora sp. M221,M221,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Ploettnerulaceae,Cadophora,Cadophora sp. M221
 GCA_058969415.1_ASM5896941v1,3715261,Cadophora sp. M2B,M2B,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Ploettnerulaceae,Cadophora,Cadophora sp. M2B
 GCA_020747065.1_Phimu1,2138324,Cadophora sp. MPI-SDFR-AT-0126,MPI-SDFR-AT-0126,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Ploettnerulaceae,Cadophora,Cadophora sp. MPI-SDFR-AT-0126
-GCA_027248405.1_ASM2724840v1,2078661,Caecomyces sp.,SIG737,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Caecomyces,Caecomyces sp.
+GCA_027248405.1_ASM2724840v1,2078661,Caecomyces sp.,SIG737,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Caecomyces,Caecomyces sp.
 GCA_026023835.1_ASM2602383v1,2939410,Caeruleum heppii,JK 8506-TS-e1937,Ascomycota,Pezizomycotina,,,,,Caeruleum,Caeruleum heppii
 GCA_001625345.1_ASM162534v1,1802957,Cairneyella variabilis,VPRI 42388,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,,Cairneyella,Cairneyella variabilis
 GCF_041956535.1_Calth1,911321,Calcarisporiella thermophila,CBS 279.70,Calcarisporiellomycota,Calcarisporiellomycotina,Calcarisporiellomycetes,,Calcarisporiellales,Calcarisporiellaceae,Calcarisporiella,Calcarisporiella thermophila
@@ -5601,8 +5601,8 @@ GCF_000585565.1_Capr_epim_CBS_606_96_V1,1182542,Capronia epimyces CBS 606.96,CBS
 GCA_030563415.1_ASM3056341v1,795804,Casaregolazyma lundiana,CBS 12271 T,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Casaregolazyma,Casaregolazyma lundiana
 GCA_030580475.1_ASM3058047v1,399783,Casaregolazyma patagonica,CBS 10443,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Casaregolazyma,Casaregolazyma patagonica
 GCA_030568895.1_ASM3056889v1,795803,Casaregolazyma suthepensis,CBS 12270 T,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Casaregolazyma,Casaregolazyma suthepensis
-GCA_059628475.1_ASM5962847v1,109876,Catenaria anguillulae,Ca-30,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Catenariaceae,Catenaria,Catenaria anguillulae
-GCA_002102555.1_Catan2,765915,Catenaria anguillulae PL171,PL171,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Catenariaceae,Catenaria,Catenaria anguillulae
+GCA_059628475.1_ASM5962847v1,109876,Catenaria anguillulae,Ca-30,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Catenariaceae,Catenaria,Catenaria anguillulae
+GCA_002102555.1_Catan2,765915,Catenaria anguillulae PL171,PL171,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Catenariaceae,Catenaria,Catenaria anguillulae
 GCA_046718245.1_ASM4671824v1,1049284,Catenulostroma hermanusense,GZ55-1,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Mycosphaerellales,Teratosphaeriaceae,Catenulostroma,Catenulostroma hermanusense
 GCA_001640685.1_ASM164068v1,72027,Catunica adiposa,CBS136.34,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Catunica,Catunica adiposa
 GCA_003615045.1_Caupr1,1555241,Caulochytrium protostelioides,ATCC 52028,Chytridiomycota,Chytridiomycotina,Caulochytriomycetes,,Caulochytriales,Caulochytriaceae,Caulochytrium,Caulochytrium protostelioides
@@ -6319,9 +6319,9 @@ GCA_964256785.1_public_SRR14722230_metabat2_bin.7,301477,Coccocarpia palmicola,,
 GCA_061538305.1_ASM61538305v1,420282,Coccomyces australis,PDD 89884,Ascomycota,Pezizomycotina,Leotiomycetes,,Rhytismatales,Rhytismataceae,Coccomyces,Coccomyces australis
 GCA_004114315.1_ASM411431v1,2082957,Cochlonema odontosperma,E-All,Zoopagomycota,Zoopagomycotina,Zoopagomycetes,,Zoopagales,Cochlonemataceae,Cochlonema,Cochlonema odontosperma
 GCA_046563265.1_ASM4656326v1,3041003,Codinaeella sp. EC4,EC4,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Chaetosphaeriales,Chaetosphaeriaceae,Codinaeella,Codinaeella sp. EC4
-GCA_026928455.1_CoeloLatAmber_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Amber,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
-GCA_026937265.1_CoeloLatMeio_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Meiospore,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
-GCA_026937105.1_CoeloLatOrange_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Orange,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
+GCA_026928455.1_CoeloLatAmber_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Amber,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
+GCA_026937265.1_CoeloLatMeio_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Meiospore,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
+GCA_026937105.1_CoeloLatOrange_1.0_UCR,945690,Coelomomyces lativittatus,CIRM-AVA-1-Orange,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Coelomomycetaceae,Coelomomyces,Coelomomyces lativittatus
 GCA_027579955.1_UCR_CoacBCRC34181_1.0,417176,Coemansia aciculifera,BCRC 34181,Kickxellomycota,Kickxellomycotina,Kickxellomycetes,,Kickxellales,Kickxellaceae,Coemansia,Coemansia aciculifera
 GCA_027579645.1_UCR_CoacCBS109363_1.0,417176,Coemansia aciculifera,CBS 190363,Kickxellomycota,Kickxellomycotina,Kickxellomycetes,,Kickxellales,Kickxellaceae,Coemansia,Coemansia aciculifera
 GCA_027579785.1_UCR_CoacCBS516.66_1.0,417176,Coemansia aciculifera,CBS 516.66,Kickxellomycota,Kickxellomycotina,Kickxellomycetes,,Kickxellales,Kickxellaceae,Coemansia,Coemansia aciculifera
@@ -6968,7 +6968,7 @@ GCA_010725545.3_Ls_assembly01,123925,Collybia sordida,NBRC 112841,Basidiomycota,
 GCA_003313185.1_ASM331318v1,2175971,Collybia sp. MG36,MG36,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Clitocybaceae,Collybia,Collybia sp. MG36
 GCA_013368555.1_LU_GYC_1.0,2823264,Collybiopsis confluens,CBS 406.79,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Omphalotaceae,Collybiopsis,Collybiopsis confluens
 GCA_000827265.1_Gymlu1,944289,Collybiopsis luxurians FD-317 M1,FD-317 M1,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Omphalotaceae,Collybiopsis,Collybiopsis luxurians
-GCA_052575995.1_ASM5257599v1,2483382,Conglomerata obtusa,FI-SK-39,Microsporidia,Microsporidiomycotina,,,,,Conglomerata,Conglomerata obtusa
+GCA_052575995.1_ASM5257599v1,2483382,Conglomerata obtusa,FI-SK-39,Microsporidia,,,,,,Conglomerata,Conglomerata obtusa
 GCA_051363225.1_ASM5136322v1,34488,Conidiobolus coronatus,20220622F,Entomophthoromycota,Entomophthoromycotina,Entomophthoromycetes,,Entomophthorales,Conidiobolaceae,Conidiobolus,Conidiobolus coronatus
 GCA_001566745.1_Conidiobolus_coronatus_NRRL28638,796925,Conidiobolus coronatus NRRL 28638,NRRL 28638,Entomophthoromycota,Entomophthoromycotina,Entomophthoromycetes,,Entomophthorales,Conidiobolaceae,Conidiobolus,Conidiobolus coronatus
 GCA_000697335.1_ConIncB7586-1.0,1357681,Conidiobolus incongruus B7586,B7586,Entomophthoromycota,Entomophthoromycotina,Entomophthoromycetes,,Entomophthorales,Conidiobolaceae,Conidiobolus,Conidiobolus incongruus
@@ -7629,7 +7629,7 @@ GCA_977066725.1_gfCryBron1.1,1890680,Cryptotrichosporon brontae,,Basidiomycota,A
 GCA_022376465.1_Tralac1,1391043,Cubamyces lactineus,CIRM-BRFM 1664,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Cubamyces,Cubamyces lactineus
 GCA_022606275.1_Tramen1,2136021,Cubamyces menziesii,CIRM-BRFM 1781,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Cubamyces,Cubamyces menziesii
 GCA_022385745.1_Leisp1,1513325,Cubamyces sp. BRFM 1775,BRFM 1775,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Cubamyces,Cubamyces sp. BRFM 1775
-GCA_014805705.1_ASM1480570v1,658444,Cucumispora dikerogammari,Dv6,Microsporidia,Microsporidiomycotina,,,,,Cucumispora,Cucumispora dikerogammari
+GCA_014805705.1_ASM1480570v1,658444,Cucumispora dikerogammari,Dv6,Microsporidia,,,,,,Cucumispora,Cucumispora dikerogammari
 GCF_010015615.1_Cucbe1,1168544,Cucurbitaria berberidis CBS 394.84,CBS 394.84,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Cucurbitariaceae,Cucurbitaria,Cucurbitaria berberidis
 GCA_013054445.1_ASM1305444v1,354080,Cudoniella acicularis,DSM 108380,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Helotiaceae,Cudoniella,Cudoniella acicularis
 GCA_040616265.1_ASM4061626v1,2078556,Cumuliphoma indica,HZGA79,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Didymellaceae,Cumuliphoma,Cumuliphoma indica
@@ -8060,8 +8060,8 @@ GCA_004307925.1_Dicsqu18370_1,114155,Dichomitus squalens,OM18370.1,Basidiomycota
 GCF_000275845.1_Dichomitus_squalens_v1.0,732165,Dichomitus squalens LYAD-421 SS1,LYAD-421 SS1,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Dichomitus,Dichomitus squalens
 GCA_025716815.1_Dicele1,101130,Dichotomocladium elegans,RSA 919-,Mucoromycota,Mucoromycotina,Mucoromycetes,,Mucorales,Lichtheimiaceae,Dichotomocladium,Dichotomocladium elegans
 GCF_033296635.1_Chafun1_v1.0,1934379,Dichotomopilus funicola,CBS 141.50,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Dichotomopilus,Dichotomopilus funicola
-GCA_016256075.1_ASM1625607v1,279532,Dictyocoela muelleri,Ou54,Microsporidia,Microsporidiomycotina,,,,,Dictyocoela,Dictyocoela muelleri
-GCA_016255985.1_ASM1625598v1,288439,Dictyocoela roeselum,Ou19,Microsporidia,Microsporidiomycotina,,,,,Dictyocoela,Dictyocoela roeselum
+GCA_016256075.1_ASM1625607v1,279532,Dictyocoela muelleri,Ou54,Microsporidia,,,,,,Dictyocoela,Dictyocoela muelleri
+GCA_016255985.1_ASM1625598v1,288439,Dictyocoela roeselum,Ou19,Microsporidia,,,,,,Dictyocoela,Dictyocoela roeselum
 GCA_964254665.1_public_SRR14722280_metabat2_bin.4,1127318,Dictyomeridium proponens,,Ascomycota,Pezizomycotina,Dothideomycetes,,Trypetheliales,Trypetheliaceae,Dictyomeridium,Dictyomeridium proponens
 GCA_029959195.1_ASM2995919v1,1464785,Dictyophora rubrovolvata,Di001,Basidiomycota,Agaricomycotina,Agaricomycetes,Phallomycetidae,Phallales,Phallaceae,Dictyophora,Dictyophora rubrovolvata
 GCA_030558955.1_ASM3055895v1,1194607,Diddensiella caesifluorescens,NRRL Y-48781,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Diddensiella,Diddensiella caesifluorescens
@@ -8294,12 +8294,12 @@ GCA_051996615.1_ASM5199661v1,3414298,Echinodenticula allantospora,MR4023,Ascomyc
 GCA_011319275.2_ASM1131927v2,260659,Echinosphaeria canescens,IRGN FVQSA248C1,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Helminthosphaeriaceae,Echinosphaeria,Echinosphaeria canescens
 GCA_028566015.2_ASM2856601v2,260659,Echinosphaeria canescens,IRGN UPH9WVSJ6L,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Helminthosphaeriaceae,Echinosphaeria,Echinosphaeria canescens
 GCA_030411725.1_Echmac1,438768,Echria macrotheca,PSN4,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Schizotheciaceae,Echria,Echria macrotheca
-GCA_038502045.1_ASM3850204v1,646526,Ecytonucleospora hepatopenaei,21-079B1,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
-GCA_026692725.1_CIBA_Ehp_1.1,646526,Ecytonucleospora hepatopenaei,CIBAehp1,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
-GCA_003709115.1_ASM370911v1,646526,Ecytonucleospora hepatopenaei,EHP-ID16,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
-GCA_023079535.1_ASM2307953v1,646526,Ecytonucleospora hepatopenaei,ERD1901,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
-GCA_002081675.1_ASM208167v1,646526,Ecytonucleospora hepatopenaei,TH1,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
-GCA_000230595.3_Edha_aedis_V4b,1003232,Edhazardia aedis USNM 41457,USNM 41457,Microsporidia,Microsporidiomycotina,,,,Culicosporidae,Edhazardia,Edhazardia aedis
+GCA_038502045.1_ASM3850204v1,646526,Ecytonucleospora hepatopenaei,21-079B1,Microsporidia,,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
+GCA_026692725.1_CIBA_Ehp_1.1,646526,Ecytonucleospora hepatopenaei,CIBAehp1,Microsporidia,,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
+GCA_003709115.1_ASM370911v1,646526,Ecytonucleospora hepatopenaei,EHP-ID16,Microsporidia,,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
+GCA_023079535.1_ASM2307953v1,646526,Ecytonucleospora hepatopenaei,ERD1901,Microsporidia,,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
+GCA_002081675.1_ASM208167v1,646526,Ecytonucleospora hepatopenaei,TH1,Microsporidia,,,,,Enterocytozoonidae,Ecytonucleospora,Ecytonucleospora hepatopenaei
+GCA_000230595.3_Edha_aedis_V4b,1003232,Edhazardia aedis USNM 41457,USNM 41457,Microsporidia,,,,,Culicosporidae,Edhazardia,Edhazardia aedis
 GCA_054948885.1_ASM5494888v1,519963,Elaphomyces granulatus,Maridalen,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Eurotiales,Elaphomycetaceae,Elaphomyces,Elaphomyces granulatus
 GCA_002240705.1_PX439,519963,Elaphomyces granulatus,OSC145934,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Eurotiales,Elaphomycetaceae,Elaphomyces,Elaphomyces granulatus
 GCA_035926155.1_ASM3592615v1,574655,Elasticomyces elasticus,CCFEE 5313,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Mycosphaerellales,Teratosphaeriaceae,Elasticomyces,Elasticomyces elasticus
@@ -8360,24 +8360,24 @@ GCA_032988165.1_ASM3298816v1,2135915,Emmonsiellopsis sp. PD_33,PD_33,Ascomycota,
 GCA_032988985.1_ASM3298898v1,2135918,Emmonsiellopsis sp. PD_5,PD_5,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Ajellomycetaceae,Emmonsiellopsis,Emmonsiellopsis sp. PD_5
 GCA_029449355.2_ASM29449355v2,2070801,Emydomyces testavorans,16-2883,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Nannizziopsiaceae,Emydomyces,Emydomyces testavorans
 GCA_062024761.1_ASM62024761v1,2070801,Emydomyces testavorans,A18098,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Nannizziopsiaceae,Emydomyces,Emydomyces testavorans
-GCA_027571585.1_ASM2757158v1,6035,Encephalitozoon cuniculi,ATCC 50602,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCA_000221285.2_Ence_cuni_EC1_V1,986730,Encephalitozoon cuniculi EC1,EC1,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCA_000221265.2_Ence_cuni_EC2_V1,989654,Encephalitozoon cuniculi EC2,EC2,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCA_000221245.2_Ence_cuni_EC3_V1,989655,Encephalitozoon cuniculi EC3,EC3,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCA_001078035.1_ECIIIL,1355160,Encephalitozoon cuniculi EcunIII-L,EcunIII-L,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCF_000091225.2_ASM9122v2,284813,Encephalitozoon cuniculi GB-M1,GB-M1,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
-GCA_029215505.1_ASM2921550v1,27973,Encephalitozoon hellem,ATCC 50451,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
-GCA_024399255.1_ASM2439925v1,27973,Encephalitozoon hellem,ATCC 50604,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
-GCA_018342045.1_Swiss_hellem_version_1,27973,Encephalitozoon hellem,Swiss,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
-GCF_000277815.2_ASM27781v3,907965,Encephalitozoon hellem ATCC 50504,ATCC 50504,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
-GCA_024399295.1_ASM2439929v1,58839,Encephalitozoon intestinalis,ATCC 50506,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
-GCA_051312775.1_ASM5131277v1,58839,Encephalitozoon intestinalis,ATCC 50507,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
-GCA_051312795.1_ASM5131279v1,58839,Encephalitozoon intestinalis,ATCC 50603,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
-GCA_051312815.1_ASM5131281v1,58839,Encephalitozoon intestinalis,ATCC 50651,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
-GCF_000146465.1_ASM14646v1,876142,Encephalitozoon intestinalis ATCC 50506,ATCC 50506,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
-GCF_000280035.1_ASM28003v2,1178016,Encephalitozoon romaleae SJ-2008,SJ-2008,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon romaleae
-GCA_986194495.1_ilEupExig1.microsporidian_1.1,3417535,Encephalitozoon sp. gmOTU3 Ox001895,,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon sp. gmOTU3 Ox001895
-GCA_986195105.1_ilNemKoen2.microsporidian_1.1,3417536,Encephalitozoon sp. gmOTU3 Ox002250,,Microsporidia,Microsporidiomycotina,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon sp. gmOTU3 Ox002250
+GCA_027571585.1_ASM2757158v1,6035,Encephalitozoon cuniculi,ATCC 50602,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCA_000221285.2_Ence_cuni_EC1_V1,986730,Encephalitozoon cuniculi EC1,EC1,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCA_000221265.2_Ence_cuni_EC2_V1,989654,Encephalitozoon cuniculi EC2,EC2,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCA_000221245.2_Ence_cuni_EC3_V1,989655,Encephalitozoon cuniculi EC3,EC3,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCA_001078035.1_ECIIIL,1355160,Encephalitozoon cuniculi EcunIII-L,EcunIII-L,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCF_000091225.2_ASM9122v2,284813,Encephalitozoon cuniculi GB-M1,GB-M1,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon cuniculi
+GCA_029215505.1_ASM2921550v1,27973,Encephalitozoon hellem,ATCC 50451,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
+GCA_024399255.1_ASM2439925v1,27973,Encephalitozoon hellem,ATCC 50604,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
+GCA_018342045.1_Swiss_hellem_version_1,27973,Encephalitozoon hellem,Swiss,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
+GCF_000277815.2_ASM27781v3,907965,Encephalitozoon hellem ATCC 50504,ATCC 50504,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon hellem
+GCA_024399295.1_ASM2439929v1,58839,Encephalitozoon intestinalis,ATCC 50506,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
+GCA_051312775.1_ASM5131277v1,58839,Encephalitozoon intestinalis,ATCC 50507,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
+GCA_051312795.1_ASM5131279v1,58839,Encephalitozoon intestinalis,ATCC 50603,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
+GCA_051312815.1_ASM5131281v1,58839,Encephalitozoon intestinalis,ATCC 50651,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
+GCF_000146465.1_ASM14646v1,876142,Encephalitozoon intestinalis ATCC 50506,ATCC 50506,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon intestinalis
+GCF_000280035.1_ASM28003v2,1178016,Encephalitozoon romaleae SJ-2008,SJ-2008,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon romaleae
+GCA_986194495.1_ilEupExig1.microsporidian_1.1,3417535,Encephalitozoon sp. gmOTU3 Ox001895,,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon sp. gmOTU3 Ox001895
+GCA_986195105.1_ilNemKoen2.microsporidian_1.1,3417536,Encephalitozoon sp. gmOTU3 Ox002250,,Microsporidia,,,,,Unikaryonidae,Encephalitozoon,Encephalitozoon sp. gmOTU3 Ox002250
 GCA_001600455.1_JCM_7946_assembly_v001,1633209,Endocalyx cinctus,JCM 7946,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Apiosporaceae,Endocalyx,Endocalyx cinctus
 GCA_014607435.1_CSIRO_EPUS_1.4,364733,Endocarpon pusillum,EPUS1.4,Ascomycota,Pezizomycotina,Eurotiomycetes,Chaetothyriomycetidae,Verrucariales,Verrucariaceae,Endocarpon,Endocarpon pusillum
 GCA_000611755.1_Endpu1.0,364733,Endocarpon pusillum,KoLRI No. LF000583,Ascomycota,Pezizomycotina,Eurotiomycetes,Chaetothyriomycetidae,Verrucariales,Verrucariaceae,Endocarpon,Endocarpon pusillum
@@ -8402,14 +8402,14 @@ GCA_987223925.1_CBS11673,698985,Entelexis spenceri,,Ascomycota,Saccharomycotina,
 GCA_030563545.1_ASM3056354v1,3732889,Entelexis stigmatis,CBS 11464 T,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Entelexis,Entelexis stigmatis
 GCA_030566755.1_ASM3056675v1,121468,Entelexis tilneyi,CBS 8794,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Entelexis,Entelexis tilneyi
 GCA_004125185.1_ASM412518v1,45600,Entelexis vaccinii,NRRL Y-17684,Ascomycota,Saccharomycotina,Dipodascomycetes,,Dipodascales,Trichomonascaceae,Entelexis,Entelexis vaccinii
-GCA_038659295.1_ASM3865929v1,1333699,Enterocytospora artemiae,ZC1,Microsporidia,Microsporidiomycotina,,,,,Enterocytospora,Enterocytospora artemiae
-GCF_000209485.1_ASM20948v1,481877,Enterocytozoon bieneusi H348,H348,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Enterocytozoon,Enterocytozoon bieneusi
-GCA_986194475.1_ilChaFerr1.microsporidian_1.1,3417537,Enterocytozoonidae sp. gmOTU24 Ox000445,,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU24 Ox000445
-GCA_985568305.1_iyOphElle1.microsporidian_1.1,3417538,Enterocytozoonidae sp. gmOTU25 NHMUK014425822,,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU25 NHMUK014425822
-GCA_985568325.1_ihTemGrac1.microsporidian_1.1_alternate_haplotype,3417539,Enterocytozoonidae sp. gmOTU26 Ox002348,,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU26 Ox002348
-GCA_985805835.1_idNeuQuad1.microsporidian_1.1,3417540,Enterocytozoonidae sp. gmOTU27 Ox002306,,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU27 Ox002306
-GCA_024243835.1_ebre_JUm2551,1912989,Enteropsectra breve,JUm2551,Microsporidia,Microsporidiomycotina,,,,,Enteropsectra,Enteropsectra breve
-GCA_002087915.1_ASM208791v1,1081671,Enterospora canceri,GB1,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Enterospora,Enterospora canceri
+GCA_038659295.1_ASM3865929v1,1333699,Enterocytospora artemiae,ZC1,Microsporidia,,,,,,Enterocytospora,Enterocytospora artemiae
+GCF_000209485.1_ASM20948v1,481877,Enterocytozoon bieneusi H348,H348,Microsporidia,,,,,Enterocytozoonidae,Enterocytozoon,Enterocytozoon bieneusi
+GCA_986194475.1_ilChaFerr1.microsporidian_1.1,3417537,Enterocytozoonidae sp. gmOTU24 Ox000445,,Microsporidia,,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU24 Ox000445
+GCA_985568305.1_iyOphElle1.microsporidian_1.1,3417538,Enterocytozoonidae sp. gmOTU25 NHMUK014425822,,Microsporidia,,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU25 NHMUK014425822
+GCA_985568325.1_ihTemGrac1.microsporidian_1.1_alternate_haplotype,3417539,Enterocytozoonidae sp. gmOTU26 Ox002348,,Microsporidia,,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU26 Ox002348
+GCA_985805835.1_idNeuQuad1.microsporidian_1.1,3417540,Enterocytozoonidae sp. gmOTU27 Ox002306,,Microsporidia,,,,,Enterocytozoonidae,,Enterocytozoonidae sp. gmOTU27 Ox002306
+GCA_024243835.1_ebre_JUm2551,1912989,Enteropsectra breve,JUm2551,Microsporidia,,,,,,Enteropsectra,Enteropsectra breve
+GCA_002087915.1_ASM208791v1,1081671,Enterospora canceri,GB1,Microsporidia,,,,,Enterocytozoonidae,Enterospora,Enterospora canceri
 GCA_986885585.1_gfEntAtrm2.hap1.1,2075521,Entoloma atromadidum,,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Entolomataceae,Entoloma,Entoloma atromadidum
 GCA_986885625.1_gfEntAtrm2.hap2.1,2075521,Entoloma atromadidum,,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Entolomataceae,Entoloma,Entoloma atromadidum
 GCA_963565915.2_gfEntClyp1.2,418785,Entoloma clypeatum,,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Entolomataceae,Entoloma,Entoloma clypeatum
@@ -11295,8 +11295,8 @@ GCA_003550305.1_ASM355030v1,658196,Glomus cerebriforme,DAOM 227022,Glomeromycota
 GCA_003833025.1_ASM383302v1,658196,Glomus cerebriforme,JS1,Glomeromycota,Glomeromycotina,Glomeromycetes,,Glomerales,Glomeraceae,Glomus,Glomus cerebriforme
 GCA_001692915.1_Glonium_stellatum_CBS_207.34_v1.0,574774,Glonium stellatum,CBS 207.34,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Gloniales,Gloniaceae,Glonium,Glonium stellatum
 GCA_030572295.1_ASM3057229v1,45569,Glucitozyma multigemmis,NRRL Y-17659,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Glucitozyma,Glucitozyma multigemmis
-GCA_061353175.1_ASM6135317v1,40978,Glugea plecoglossi,Gpl-01,Microsporidia,Microsporidiomycotina,,,,Glugeidae,Glugea,Glugea plecoglossi
-GCA_052576065.1_ASM5257606v1,174680,Glugoides intestinalis,KZ-23-1,Microsporidia,Microsporidiomycotina,,,,Glugeidae,Glugoides,Glugoides intestinalis
+GCA_061353175.1_ASM6135317v1,40978,Glugea plecoglossi,Gpl-01,Microsporidia,,,,,Glugeidae,Glugea,Glugea plecoglossi
+GCA_052576065.1_ASM5257606v1,174680,Glugoides intestinalis,KZ-23-1,Microsporidia,,,,,Glugeidae,Glugoides,Glugoides intestinalis
 GCA_020080175.1_ASM2008017v1,1670608,Glutinoglossum americanum,GBOQ0MN5Z8,Ascomycota,Pezizomycotina,Geoglossomycetes,,Geoglossales,Geoglossaceae,Glutinoglossum,Glutinoglossum americanum
 GCA_021527555.1_ASM2152755v1,1670608,Glutinoglossum americanum,NJ5LD2XGHE,Ascomycota,Pezizomycotina,Geoglossomycetes,,Geoglossales,Geoglossaceae,Glutinoglossum,Glutinoglossum americanum
 GCA_029001875.1_ASM2900187v1,1940663,Gnomoniopsis castaneae,GN01,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Diaporthales,Gnomoniaceae,Gnomoniopsis,Gnomoniopsis castaneae
@@ -11321,8 +11321,8 @@ GCA_905337335.1_GTX0158_lecanoromycete,1940652,Gomphillus americanus,,Ascomycota
 GCA_964255765.1_public_SRR14722181_concoct_bin.15,1457650,Gomphillus calycioides,,Ascomycota,Pezizomycotina,Lecanoromycetes,Ostropomycetidae,Ostropales,Graphidaceae,Gomphillus,Gomphillus calycioides
 GCA_003316585.1_ASM331658v1,104221,Gomphus bonarii,MG147,Basidiomycota,Agaricomycotina,Agaricomycetes,Phallomycetidae,Gomphales,Gomphaceae,Gomphus,Gomphus bonarii
 GCA_003314385.1_ASM331438v1,2175977,Gomphus sp. MG54,MG54,Basidiomycota,Agaricomycotina,Agaricomycetes,Phallomycetidae,Gomphales,Gomphaceae,Gomphus,Gomphus sp. MG54
-GCA_001574975.1_Ganpr1,1344416,Gonapodya prolifera JEL478,JEL478,Monoblepharomycota,Monoblepharidomycotina,Monoblepharidomycetes,,Monoblepharidales,Gonapodyaceae,Gonapodya,Gonapodya prolifera
-GCA_027604505.1_ASM2760450v1,2725673,Gonapodya sp. JEL0774,JEL0774,Monoblepharomycota,Monoblepharidomycotina,Monoblepharidomycetes,,Monoblepharidales,Gonapodyaceae,Gonapodya,Gonapodya sp. JEL0774
+GCA_001574975.1_Ganpr1,1344416,Gonapodya prolifera JEL478,JEL478,Monoblepharomycota,,Monoblepharidomycetes,,Monoblepharidales,Gonapodyaceae,Gonapodya,Gonapodya prolifera
+GCA_027604505.1_ASM2760450v1,2725673,Gonapodya sp. JEL0774,JEL0774,Monoblepharomycota,,Monoblepharidomycetes,,Monoblepharidales,Gonapodyaceae,Gonapodya,Gonapodya sp. JEL0774
 GCA_062085930.1_ASM62085930v1,3092193,Gondwania joannae,CPCC401951,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Gondwania,Gondwania joannae
 GCA_062085931.1_ASM62085931v1,1301432,Gondwania regalis,CPCC401965,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Gondwania,Gondwania regalis
 GCA_025201375.1_Gonbut1,101105,Gongronella butleri,CBS 227.36,Mucoromycota,Mucoromycotina,Mucoromycetes,,Mucorales,Cunninghamellaceae,Gongronella,Gongronella butleri
@@ -11366,7 +11366,7 @@ GCA_001938055.1_ASM193805v1,360150,Grosmannia penicillata,CBS 116008,Ascomycota,
 GCA_002778075.1_ASM277807v1,360150,Grosmannia penicillata,CBS 134055,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Ophiostomatales,Ophiostomataceae,Grosmannia,Grosmannia penicillata
 GCA_029299595.1_LepSer_1.0,360152,Grosmannia serpens,CMW60,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Ophiostomatales,Ophiostomataceae,Grosmannia,Grosmannia serpens
 GCA_015852425.1_UCR_Mcyst1230_1.0,979690,Gryganskiella cystojenkinii,1230,Mortierellomycota,Mortierellomycotina,Mortierellomycetes,,Mortierellales,Mortierellaceae,Gryganskiella,Gryganskiella cystojenkinii
-GCA_052575965.1_ASM5257596v1,174688,Gurleya vavrai,CH-H,Microsporidia,Microsporidiomycotina,,,,Gurleyidae,Gurleya,Gurleya vavrai
+GCA_052575965.1_ASM5257596v1,174688,Gurleya vavrai,CH-H,Microsporidia,,,,,Gurleyidae,Gurleya,Gurleya vavrai
 GCF_019112545.1_Guyne1,856835,Guyanagaster necrorhizus,MCA 3950,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Physalacriaceae,Guyanagaster,Guyanagaster necrorhizus
 GCA_038088995.1_TH8848-Guyanaporus-albipodus,1748404,Guyanaporus albipodus,G4419,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Guyanaporus,Guyanaporus albipodus
 GCA_964256515.1_public_SRR14721983_metabat2_bin.1,2760385,Gyalecta farlowii,,Ascomycota,Pezizomycotina,Lecanoromycetes,Ostropomycetidae,Ostropales,Gyalectaceae,Gyalecta,Gyalecta farlowii
@@ -11423,11 +11423,11 @@ GCA_051942025.1_KEW_Hasp1,3058876,Haloplaca sp. 1 TL-2023,LIQ224CACE,Ascomycota,
 GCA_051941845.1_KEW_Hasp2,3058880,Haloplaca sp. 2 TL-2023,LIQ235IKAU,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Haloplaca,Haloplaca sp. 2 TL-2023
 GCF_025201355.1_Halrad1,101107,Halteromyces radiatus,CBS 162.75,Mucoromycota,Mucoromycotina,Mucoromycetes,,Mucorales,Cunninghamellaceae,Halteromyces,Halteromyces radiatus
 GCA_027569715.1_ASM2756971v1,39317,Hamigera avellanea,NRRL 1938,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Eurotiales,Aspergillaceae,Hamigera,Hamigera avellanea
-GCA_004325065.1_BEOM2_v1,148818,Hamiltosporidium magnivora,BE-OM-2,Microsporidia,Microsporidiomycotina,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium magnivora
-GCA_004325035.1_ASM432503v1,148818,Hamiltosporidium magnivora,IL-BN-2,Microsporidia,Microsporidiomycotina,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium magnivora
-GCA_022605425.2_FIOER33_v3,1176355,Hamiltosporidium tvaerminnensis,FI-OER-3-3,Microsporidia,Microsporidiomycotina,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
-GCA_004325075.1_ILG3_v1,1176355,Hamiltosporidium tvaerminnensis,IL-G-3,Microsporidia,Microsporidiomycotina,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
-GCA_000180835.1_ASM18083v1,1176355,Hamiltosporidium tvaerminnensis,OER-3-3,Microsporidia,Microsporidiomycotina,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
+GCA_004325065.1_BEOM2_v1,148818,Hamiltosporidium magnivora,BE-OM-2,Microsporidia,,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium magnivora
+GCA_004325035.1_ASM432503v1,148818,Hamiltosporidium magnivora,IL-BN-2,Microsporidia,,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium magnivora
+GCA_022605425.2_FIOER33_v3,1176355,Hamiltosporidium tvaerminnensis,FI-OER-3-3,Microsporidia,,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
+GCA_004325075.1_ILG3_v1,1176355,Hamiltosporidium tvaerminnensis,IL-G-3,Microsporidia,,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
+GCA_000180835.1_ASM18083v1,1176355,Hamiltosporidium tvaerminnensis,OER-3-3,Microsporidia,,,,,Dubosqiidae,Hamiltosporidium,Hamiltosporidium tvaerminnensis
 GCA_030567235.1_ASM3056723v1,211099,Hanseniaspora clermontiae,NRRL Y-27515,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycodales,Saccharomycodaceae,Hanseniaspora,Hanseniaspora clermontiae
 GCA_054658755.1_Hdr_assembly01,3389738,Hanseniaspora drosophilae,JCM 36741,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycodales,Saccharomycodaceae,Hanseniaspora,Hanseniaspora drosophilae
 GCA_003020785.1_Hgam_CRUB1928T_v1,2094518,Hanseniaspora gamundiae,CRUB 1928,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycodales,Saccharomycodaceae,Hanseniaspora,Hanseniaspora gamundiae
@@ -11593,8 +11593,8 @@ GCA_030563365.1_ASM3056336v1,679938,Hemisphaericaspora xylanilytica,NBRC 106499_
 GCA_002105455.1_ASM210545v1,1699422,Hemisphaericaspora xylofermentans,UFMG-HMD23.3,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Hemisphaericaspora,Hemisphaericaspora xylofermentans
 GCA_030568055.1_ASM3056805v1,1071379,Henningerozyma blattae,NRRL Y-10934,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycetales,Saccharomycetaceae,Henningerozyma,Henningerozyma blattae
 GCF_000315915.1_ASM31591v1,1071380,Henningerozyma blattae CBS 6284,type strain_CBS 6284,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycetales,Saccharomycetaceae,Henningerozyma,Henningerozyma blattae
-GCA_002087885.1_ASM208788v1,1081669,Hepatospora eriocheir,GB1,Microsporidia,Microsporidiomycotina,,,,Hepatosporidae,Hepatospora,Hepatospora eriocheir
-GCA_002087875.1_ASM208787v1,1081669,Hepatospora eriocheir,canceri,Microsporidia,Microsporidiomycotina,,,,Hepatosporidae,Hepatospora,Hepatospora eriocheir
+GCA_002087885.1_ASM208788v1,1081669,Hepatospora eriocheir,GB1,Microsporidia,,,,,Hepatosporidae,Hepatospora,Hepatospora eriocheir
+GCA_002087875.1_ASM208787v1,1081669,Hepatospora eriocheir,canceri,Microsporidia,,,,,Hepatosporidae,Hepatospora,Hepatospora eriocheir
 GCA_004681135.1_ASM468113v1,135208,Hericium alpestre,DSM 108284,Basidiomycota,Agaricomycotina,Agaricomycetes,,Russulales,Hericiaceae,Hericium,Hericium alpestre
 GCA_964264465.1_gfHerCora1.1,100756,Hericium coralloides,,Basidiomycota,Agaricomycotina,Agaricomycetes,,Russulales,Hericiaceae,Hericium,Hericium coralloides
 GCA_003675405.1_ASM367540v1,100756,Hericium coralloides,tvtc0002,Basidiomycota,Agaricomycotina,Agaricomycetes,,Russulales,Hericiaceae,Hericium,Hericium coralloides
@@ -11756,7 +11756,7 @@ GCA_000712465.1_CMo_1.0,1580861,Huntiella moniliformis,CBS 118127,Ascomycota,Pez
 GCA_000833645.1_ASM83364v1,1580864,Huntiella omanensis,CMW 11056,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Huntiella,Huntiella omanensis
 GCA_001483325.1_ASM148332v1,1580867,Huntiella savannae,CBS 121151,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Huntiella,Huntiella savannae
 GCA_027744755.1_ASM2774475v1,1580871,Huntiella tyalla,CMW28920,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Huntiella,Huntiella tyalla
-GCA_025558095.1_Hyacur1,82268,Hyaloraphidium curvatum,SAG235-1,Monoblepharomycota,Hyaloraphidiomycotina,Hyaloraphidiomycetes,,Hyaloraphidiales,Hyaloraphidiaceae,Hyaloraphidium,Hyaloraphidium curvatum
+GCA_025558095.1_Hyacur1,82268,Hyaloraphidium curvatum,SAG235-1,Monoblepharomycota,,Hyaloraphidiomycetes,,Hyaloraphidiales,Hyaloraphidiaceae,Hyaloraphidium,Hyaloraphidium curvatum
 GCA_047716735.1_ASM4771673v1,3115507,Hyalorbilia aff. multiguttulata,DoUCR50,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Hyalorbilia,Hyalorbilia aff. multiguttulata
 GCA_047716705.1_ASM4771670v1,3115506,Hyalorbilia cf. ulicicola,ARF-L,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Hyalorbilia,Hyalorbilia cf. ulicicola
 GCA_047716655.1_ASM4771665v1,2654564,Hyalorbilia oviparasitica,GloDo,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Hyalorbilia,Hyalorbilia oviparasitica
@@ -14142,7 +14142,7 @@ GCA_037953715.1_ASM3795371v1,3123294,Metarhizium sp. BCC 4849,BCC 4849,Ascomycot
 GCA_057814495.1_ASM5781449v1,3435393,Metarhizium sp. ILB167,ILB167,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Metarhizium,Metarhizium sp. ILB167
 GCA_057662235.1_ASM5766223v1,3435394,Metarhizium sp. ILB182,ILB182,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Metarhizium,Metarhizium sp. ILB182
 GCA_051529315.1_YNP52,3120206,Metarhizium sp. MUC4166,MUC4166,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Metarhizium,Metarhizium sp. MUC4166
-GCA_003600395.1_ASM360039v1,2248764,Metchnikovella incurvata,LNA5,Microsporidia,Microsporidiomycotina,,,,Metchnikovellidae,Metchnikovella,Metchnikovella incurvata
+GCA_003600395.1_ASM360039v1,2248764,Metchnikovella incurvata,LNA5,Microsporidia,,,,,Metchnikovellidae,Metchnikovella,Metchnikovella incurvata
 GCA_030566455.1_ASM3056645v1,353897,Metschnikowia aberdeeniae,NRRL Y-27921 T,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Metschnikowia,Metschnikowia aberdeeniae
 GCA_002370615.1_ASM237061v1,353897,Metschnikowia aberdeeniae,SUB 05-213.1,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Metschnikowia,Metschnikowia aberdeeniae
 GCA_002374675.1_ASM237467v1,353897,Metschnikowia aberdeeniae,UWOPS 07-202.1,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Metschnikowia,Metschnikowia aberdeeniae
@@ -14403,11 +14403,11 @@ GCA_059101705.1_ASM5910170v1,5520,Microdochium nivale,F00246,Ascomycota,Pezizomy
 GCA_026745475.1_ASM2674547v1,5520,Microdochium nivale,F00608,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Microdochiaceae,Microdochium,Microdochium nivale
 GCA_031142775.1_ASM3114277v1,1501415,Microdochium paspali,I16,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Microdochiaceae,Microdochium,Microdochium paspali
 GCF_020744255.1_Mictri1,1682393,Microdochium trichocladiopsis,MPI-CAGE-CH-0230,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Microdochiaceae,Microdochium,Microdochium trichocladiopsis
-GCA_032191455.1_ICIPE_MspMB_1.0,2715920,Microsporidia sp. MB,AHL03,Microsporidia,Microsporidiomycotina,,,,,,Microsporidia sp. MB
-GCA_049634765.1_KEMRI_ICIPE_Tes0708gam,2715920,Microsporidia sp. MB,BSAL01234,Microsporidia,Microsporidiomycotina,,,,,,Microsporidia sp. MB
-GCA_049634785.1_KEMRI_ICIPE_Tes094gam,2715920,Microsporidia sp. MB,BSALO12345,Microsporidia,Microsporidiomycotina,,,,,,Microsporidia sp. MB
-GCA_050230985.1_KEMRI_ICIPE_ABN394,2715920,Microsporidia sp. MB,BUSABN394_1.0,Microsporidia,Microsporidiomycotina,,,,,,Microsporidia sp. MB
-GCA_056153265.1_UG_MB_1.1,2715920,Microsporidia sp. MB,SOUVK7,Microsporidia,Microsporidiomycotina,,,,,,Microsporidia sp. MB
+GCA_032191455.1_ICIPE_MspMB_1.0,2715920,Microsporidia sp. MB,AHL03,Microsporidia,,,,,,,Microsporidia sp. MB
+GCA_049634765.1_KEMRI_ICIPE_Tes0708gam,2715920,Microsporidia sp. MB,BSAL01234,Microsporidia,,,,,,,Microsporidia sp. MB
+GCA_049634785.1_KEMRI_ICIPE_Tes094gam,2715920,Microsporidia sp. MB,BSALO12345,Microsporidia,,,,,,,Microsporidia sp. MB
+GCA_050230985.1_KEMRI_ICIPE_ABN394,2715920,Microsporidia sp. MB,BUSABN394_1.0,Microsporidia,,,,,,,Microsporidia sp. MB
+GCA_056153265.1_UG_MB_1.1,2715920,Microsporidia sp. MB,SOUVK7,Microsporidia,,,,,,,Microsporidia sp. MB
 GCA_051943555.1_ASM5194355v1,34393,Microsporum audouinii,CBS 119449,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Arthrodermataceae,Microsporum,Microsporum audouinii
 GCA_051943575.1_ASM5194357v1,34393,Microsporum audouinii,CBS 332.68,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Arthrodermataceae,Microsporum,Microsporum audouinii
 GCA_054126585.1_CBS495.86,34393,Microsporum audouinii,CBS 495.86,Ascomycota,Pezizomycotina,Eurotiomycetes,Eurotiomycetidae,Onygenales,Arthrodermataceae,Microsporum,Microsporum audouinii
@@ -14487,8 +14487,8 @@ GCA_050916165.1_Ther_M_farinosa_SM1_1,4920,Millerozyma farinosa,SM1,Ascomycota,S
 GCA_000315895.1_ASM31589v1,559304,Millerozyma farinosa CBS 7064,,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Millerozyma,Millerozyma farinosa
 GCF_000315895.1_ASM31589v1,559304,Millerozyma farinosa CBS 7064,CBS 7064,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Millerozyma,Millerozyma farinosa
 GCA_030556505.1_ASM3055650v1,676211,Millerozyma pseudofarinosa,NCYC 386,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Millerozyma,Millerozyma pseudofarinosa
-GCA_052576055.1_ASM5257605v1,1485682,Mitosporidium daphniae,CH-H,Microsporidia,Microsporidiomycotina,,,,,Mitosporidium,Mitosporidium daphniae
-GCF_000760515.2_UGP1.1,1485682,Mitosporidium daphniae,UGP3,Microsporidia,Microsporidiomycotina,,,,,Mitosporidium,Mitosporidium daphniae
+GCA_052576055.1_ASM5257605v1,1485682,Mitosporidium daphniae,CH-H,Microsporidia,,,,,,Mitosporidium,Mitosporidium daphniae
+GCF_000760515.2_UGP1.1,1485682,Mitosporidium daphniae,UGP3,Microsporidia,,,,,,Mitosporidium,Mitosporidium daphniae
 GCA_982397275.1_T33-F,34349,Mixia osmundae,,Basidiomycota,Pucciniomycotina,Mixiomycetes,,Mixiales,Mixiaceae,Mixia,Mixia osmundae
 GCF_000708205.1_Mixia_osmundae_v1.0,764103,Mixia osmundae IAM 14324,IAM 14324,Basidiomycota,Pucciniomycotina,Mixiomycetes,,Mixiales,Mixiaceae,Mixia,Mixia osmundae
 GCA_964255985.1_public_SRR12240185_concoct_bin.1,116798,Mobergia calculiformis,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Caliciales,Physciaceae,Mobergia,Mobergia calculiformis
@@ -15101,33 +15101,33 @@ GCA_022578685.1_NsCB679_1,109381,Nemania serpens,CBS 679.86,Ascomycota,Pezizomyc
 GCA_022432375.1_NeFL0031_2,2663370,Nemania sp. FL0031,FL0031,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Nemania,Nemania sp. FL0031
 GCA_022578715.1_NeFL0916_1,2614608,Nemania sp. FL0916,FL0916,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Nemania,Nemania sp. FL0916
 GCA_022578495.1_Nemani1,2614580,Nemania sp. NC0429,NC0429,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Nemania,Nemania sp. NC0429
-GCA_000250695.1_Nema_parisii_ERTm2_V1,1913371,Nematocida ausubeli,ERTm2,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCF_000738915.1_Nema_sp_1_ERTm6_V2,1913371,Nematocida ausubeli,ERTm6,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCA_024243925.1_naus_JUm2520,1913371,Nematocida ausubeli,JUm2520,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCA_024243895.1_naus_JUm2796,1913371,Nematocida ausubeli,JUm2796,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCA_024243705.1_naus_LUAm26,1913371,Nematocida ausubeli,LUAm26,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCA_024243685.1_naus_LUAm27,1913371,Nematocida ausubeli,LUAm27,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCA_024243815.1_naus_LUAm28,1913371,Nematocida ausubeli,LUAm28,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ausubeli
-GCF_001642395.1_ASM164239v1,1805483,Nematocida displodere,JUm2807,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida displodere
-GCF_024244095.1_nhom_JUm1504,1912981,Nematocida homosporus,JUm1504,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida homosporus
-GCA_001642415.1_ASM164241v1,1805481,Nematocida ironsii,ERTm5,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida ironsii
-GCF_021653875.1_ASM2165387v1,1912982,Nematocida major,JUm2507,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida major
-GCF_024244105.1_nmin_JUm1510,1912983,Nematocida minor,JUm1510,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida minor
-GCA_024243795.1_npar_JUm1248,586133,Nematocida parisii,JUm1248,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024243715.1_npar_JUm1762,586133,Nematocida parisii,JUm1762,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024243675.1_npar_JUm2106,586133,Nematocida parisii,JUm2106,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024243695.1_npar_JUm2132,586133,Nematocida parisii,JUm2132,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024243875.1_npar_LUAm12,586133,Nematocida parisii,LUAm12,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024243855.1_npar_LUAm13,586133,Nematocida parisii,LUAm13,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCF_000250985.1_Nema_parisii_ERTm1_V3,881290,Nematocida parisii ERTm1,ERTm1,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_000190615.1_Nema_parisii_ERTm3_V1,935791,Nematocida parisii ERTm3,ERTm3,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida parisii
-GCA_024244115.1_ncid_AWRm77,2670344,Nematocida sp. AWRm77,AWRm77,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. AWRm77
-GCA_024244055.1_niro_AWRm78,2670341,Nematocida sp. AWRm78,AWRm78,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. AWRm78
-GCA_024243935.1_niro_AWRm79,2670342,Nematocida sp. AWRm79,AWRm79,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. AWRm79
-GCA_024244045.1_nokw_AWRm80,2670343,Nematocida sp. AWRm80,AWRm80,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. AWRm80
-GCA_024244035.1_nfer_LUAm1,2670338,Nematocida sp. LUAm1,LUAm1,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. LUAm1
-GCA_024244025.1_nfer_LUAm2,2670339,Nematocida sp. LUAm2,LUAm2,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. LUAm2
-GCA_024243985.1_nfer_LUAm3,2670340,Nematocida sp. LUAm3,LUAm3,Microsporidia,Microsporidiomycotina,,,,,Nematocida,Nematocida sp. LUAm3
+GCA_000250695.1_Nema_parisii_ERTm2_V1,1913371,Nematocida ausubeli,ERTm2,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCF_000738915.1_Nema_sp_1_ERTm6_V2,1913371,Nematocida ausubeli,ERTm6,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCA_024243925.1_naus_JUm2520,1913371,Nematocida ausubeli,JUm2520,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCA_024243895.1_naus_JUm2796,1913371,Nematocida ausubeli,JUm2796,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCA_024243705.1_naus_LUAm26,1913371,Nematocida ausubeli,LUAm26,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCA_024243685.1_naus_LUAm27,1913371,Nematocida ausubeli,LUAm27,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCA_024243815.1_naus_LUAm28,1913371,Nematocida ausubeli,LUAm28,Microsporidia,,,,,,Nematocida,Nematocida ausubeli
+GCF_001642395.1_ASM164239v1,1805483,Nematocida displodere,JUm2807,Microsporidia,,,,,,Nematocida,Nematocida displodere
+GCF_024244095.1_nhom_JUm1504,1912981,Nematocida homosporus,JUm1504,Microsporidia,,,,,,Nematocida,Nematocida homosporus
+GCA_001642415.1_ASM164241v1,1805481,Nematocida ironsii,ERTm5,Microsporidia,,,,,,Nematocida,Nematocida ironsii
+GCF_021653875.1_ASM2165387v1,1912982,Nematocida major,JUm2507,Microsporidia,,,,,,Nematocida,Nematocida major
+GCF_024244105.1_nmin_JUm1510,1912983,Nematocida minor,JUm1510,Microsporidia,,,,,,Nematocida,Nematocida minor
+GCA_024243795.1_npar_JUm1248,586133,Nematocida parisii,JUm1248,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024243715.1_npar_JUm1762,586133,Nematocida parisii,JUm1762,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024243675.1_npar_JUm2106,586133,Nematocida parisii,JUm2106,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024243695.1_npar_JUm2132,586133,Nematocida parisii,JUm2132,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024243875.1_npar_LUAm12,586133,Nematocida parisii,LUAm12,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024243855.1_npar_LUAm13,586133,Nematocida parisii,LUAm13,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCF_000250985.1_Nema_parisii_ERTm1_V3,881290,Nematocida parisii ERTm1,ERTm1,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_000190615.1_Nema_parisii_ERTm3_V1,935791,Nematocida parisii ERTm3,ERTm3,Microsporidia,,,,,,Nematocida,Nematocida parisii
+GCA_024244115.1_ncid_AWRm77,2670344,Nematocida sp. AWRm77,AWRm77,Microsporidia,,,,,,Nematocida,Nematocida sp. AWRm77
+GCA_024244055.1_niro_AWRm78,2670341,Nematocida sp. AWRm78,AWRm78,Microsporidia,,,,,,Nematocida,Nematocida sp. AWRm78
+GCA_024243935.1_niro_AWRm79,2670342,Nematocida sp. AWRm79,AWRm79,Microsporidia,,,,,,Nematocida,Nematocida sp. AWRm79
+GCA_024244045.1_nokw_AWRm80,2670343,Nematocida sp. AWRm80,AWRm80,Microsporidia,,,,,,Nematocida,Nematocida sp. AWRm80
+GCA_024244035.1_nfer_LUAm1,2670338,Nematocida sp. LUAm1,LUAm1,Microsporidia,,,,,,Nematocida,Nematocida sp. LUAm1
+GCA_024244025.1_nfer_LUAm2,2670339,Nematocida sp. LUAm2,LUAm2,Microsporidia,,,,,,Nematocida,Nematocida sp. LUAm2
+GCA_024243985.1_nfer_LUAm3,2670340,Nematocida sp. LUAm3,LUAm3,Microsporidia,,,,,,Nematocida,Nematocida sp. LUAm3
 GCA_030572795.1_ASM3057279v1,2859415,Nematodospora anomalae,CBS 13927,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Nematodospora,Nematodospora anomalae
 GCA_030565165.1_ASM3056516v1,864349,Nematodospora valgi,CBS 12562,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Debaryomycetaceae,Nematodospora,Nematodospora valgi
 GCF_038497935.1_Diptot1,44089,Neoaidaea tothii,CBS 759.85,Ascomycota,Saccharomycotina,Lipomycetes,,Lipomycetales,Lipomycetaceae,Neoaidaea,Neoaidaea tothii
@@ -15144,22 +15144,22 @@ GCA_025371055.2_ASM2537105v2,2717575,Neoboletus subvelutipes,KM-2022,Basidiomyco
 GCA_003316035.1_ASM331603v1,2717575,Neoboletus subvelutipes,MG31,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Neoboletus,Neoboletus subvelutipes
 GCA_062058150.1_ASM62058150v1,1748416,Neoboletus thibetanus,TARN-Gb,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Neoboletus,Neoboletus thibetanus
 GCA_003988965.1_ASM398896v1,1461596,Neobulgaria alba,D2031,Ascomycota,Pezizomycotina,Leotiomycetes,,Helotiales,Gelatinodiscaceae,Neobulgaria,Neobulgaria alba
-GCA_975848665.1_SNW_BASALT_bin1877_ASM_v1,1754190,Neocallimastix californiae,,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_002104975.1_Neocallimastix_sp._G1_v1.0,1754190,Neocallimastix californiae,G1,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248925.1_ASM2724892v1,1754190,Neocallimastix californiae,SIG720,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248825.1_ASM2724882v1,1754190,Neocallimastix californiae,SIG721,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248785.1_ASM2724878v1,1754190,Neocallimastix californiae,SIG722,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248605.1_ASM2724860v1,1754190,Neocallimastix californiae,SIG723,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248765.1_ASM2724876v1,1754190,Neocallimastix californiae,SIG724,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248625.1_ASM2724862v1,1754190,Neocallimastix californiae,SIG725,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248705.1_ASM2724870v1,1754190,Neocallimastix californiae,SIG726,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248525.1_ASM2724852v1,1754190,Neocallimastix californiae,SIG727,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248425.1_ASM2724842v1,1754190,Neocallimastix californiae,SIG728,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248585.1_ASM2724858v1,1754190,Neocallimastix californiae,SIG729,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248345.1_ASM2724834v1,1754190,Neocallimastix californiae,SIG730,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_027248385.1_ASM2724838v1,1754190,Neocallimastix californiae,SIG731,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
-GCA_016946835.1_ASM1694683v1,2767002,Neocallimastix lanati,sp3,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix lanati
-GCA_050613775.1_Neocon1,3108450,Neocallimastix sp. 'constans',G3,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix sp. 'constans'
+GCA_975848665.1_SNW_BASALT_bin1877_ASM_v1,1754190,Neocallimastix californiae,,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_002104975.1_Neocallimastix_sp._G1_v1.0,1754190,Neocallimastix californiae,G1,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248925.1_ASM2724892v1,1754190,Neocallimastix californiae,SIG720,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248825.1_ASM2724882v1,1754190,Neocallimastix californiae,SIG721,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248785.1_ASM2724878v1,1754190,Neocallimastix californiae,SIG722,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248605.1_ASM2724860v1,1754190,Neocallimastix californiae,SIG723,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248765.1_ASM2724876v1,1754190,Neocallimastix californiae,SIG724,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248625.1_ASM2724862v1,1754190,Neocallimastix californiae,SIG725,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248705.1_ASM2724870v1,1754190,Neocallimastix californiae,SIG726,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248525.1_ASM2724852v1,1754190,Neocallimastix californiae,SIG727,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248425.1_ASM2724842v1,1754190,Neocallimastix californiae,SIG728,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248585.1_ASM2724858v1,1754190,Neocallimastix californiae,SIG729,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248345.1_ASM2724834v1,1754190,Neocallimastix californiae,SIG730,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_027248385.1_ASM2724838v1,1754190,Neocallimastix californiae,SIG731,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix californiae
+GCA_016946835.1_ASM1694683v1,2767002,Neocallimastix lanati,sp3,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix lanati
+GCA_050613775.1_Neocon1,3108450,Neocallimastix sp. 'constans',G3,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Neocallimastix,Neocallimastix sp. 'constans'
 GCA_016612005.1_ASM1661200v1,1979465,Neocamarosporium betae,Pb1,Ascomycota,Pezizomycotina,Dothideomycetes,,,Neocamarosporiaceae,Neocamarosporium,Neocamarosporium betae
 GCA_022814695.1_ASM2281469v1,1431937,Neocatenulostroma microsporum,FJI-L3-BK-P2,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Mycosphaerellales,Teratosphaeriaceae,Neocatenulostroma,Neocatenulostroma microsporum
 GCA_025603075.1_Conth1,1314799,Neoconidiobolus thromboides FSU 785,FSU 785,Entomophthoromycota,Entomophthoromycotina,Entomophthoromycetes,,Entomophthorales,Neoconidiobolaceae,Neoconidiobolus,Neoconidiobolus thromboides
@@ -15251,8 +15251,8 @@ GCA_003934905.1_ASM393490v1,1735992,Neonectria sp. DH2,DH2,Ascomycota,Pezizomyco
 GCA_051527695.1_YNP23,3298997,Neonectria sp. MB3469,MB3469,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Nectriaceae,Neonectria,Neonectria sp. MB3469
 GCA_051527915.1_YNP13,3348190,Neonectria sp. MB820980,MB820980,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Nectriaceae,Neonectria,Neonectria sp. MB820980
 GCA_003987895.1_ASM398789v1,71958,Neonothopanus nambi,BIN 2379,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Omphalotaceae,Neonothopanus,Neonothopanus nambi
-GCA_985805865.1_idTipConf1.microsporidian_1.1,3417541,Neopereziidae sp. gmOTU28 NHMUK014561543,,Microsporidia,Microsporidiomycotina,,,,Neopereziidae,,Neopereziidae sp. gmOTU28 NHMUK014561543
-GCA_985806015.1_ieEphVulg1.microsporidian_1.1,3417542,Neopereziidae sp. gmOTU29 Ox002475,,Microsporidia,Microsporidiomycotina,,,,Neopereziidae,,Neopereziidae sp. gmOTU29 Ox002475
+GCA_985805865.1_idTipConf1.microsporidian_1.1,3417541,Neopereziidae sp. gmOTU28 NHMUK014561543,,Microsporidia,,,,,Neopereziidae,,Neopereziidae sp. gmOTU28 NHMUK014561543
+GCA_985806015.1_ieEphVulg1.microsporidian_1.1,3417542,Neopereziidae sp. gmOTU29 Ox002475,,Microsporidia,,,,,Neopereziidae,,Neopereziidae sp. gmOTU29 Ox002475
 GCA_014621435.1_ASM1462143v1,289240,Neopestalotiopsis clavispora,IHI 201606,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Sporocadaceae,Neopestalotiopsis,Neopestalotiopsis clavispora
 GCA_046562335.1_ASM4656233v1,1562163,Neopestalotiopsis cubana,PHNWZS16,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Sporocadaceae,Neopestalotiopsis,Neopestalotiopsis cubana
 GCA_049996555.1_ASM4999655v1,1562195,Neopestalotiopsis formicidarum,KubGAU F207,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Sporocadaceae,Neopestalotiopsis,Neopestalotiopsis formicidarum
@@ -15515,20 +15515,20 @@ GCA_048773225.1_ASM4877322v1,2022762,Nigrospora vesicularis,LC7010,Ascomycota,Pe
 GCA_000758425.1_ASM75842v1,36927,Nilaparvata lugens yeast-like symbiont,Hangzhou,Ascomycota,,,,,,,Nilaparvata lugens yeast-like symbiont
 GCA_018831755.1_ASM1883175v1,2996322,Niveomyces coronatus,Field W _7-22-19,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Cordycipitaceae,Niveomyces,Niveomyces coronatus
 GCA_001636815.1_SPI_1.0,1081102,Niveomyces insectorum RCEF 264,RCEF 264,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Cordycipitaceae,Niveomyces,Niveomyces insectorum
-GCA_046563025.1_PP3_Na_1,3121251,Nosema astafloridana,PP3,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema astafloridana
-GCA_046563065.1_PS1_Na_1,3121251,Nosema astafloridana,PS1,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema astafloridana
-GCA_000383075.1_NosBomCQ1_v1.0,578461,Nosema bombycis CQ1,CQ1,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema bombycis
-GCA_015832245.1_ASM1583224v1,83296,Nosema granulosis,Ou3-Ou53,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema granulosis
-GCA_028335825.1_nosMus_AU001_v1,2873936,Nosema muscidifuracis,AU001,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema muscidifuracis
-GCA_046563365.1_FR26_Nr_1,3121250,Nosema rusticus,FR26,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema rusticus
-GCA_985801995.1_iyVulBima1.microsporidian_1.1,3417529,Nosema sp. gmOTU18 Ox002557,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema sp. gmOTU18 Ox002557
-GCA_986191025.1_iyAmbProt1.microsporidian_1.1,3417530,Nosema sp. gmOTU19 Ox001795,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema sp. gmOTU19 Ox001795
-GCA_985805755.1_ihCicViri2.microsporidian_1.1,3417531,Nosema sp. gmOTU20 Ox002937,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema sp. gmOTU20 Ox002937
-GCA_985568285.1_ilEudLacu3.microsporidian_1.1,3417532,Nosema sp. gmOTU21 Ox000576,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema sp. gmOTU21 Ox000576
-GCA_986195055.1_ilMytImpu1.microsporidian_1.1,3417533,Nosema sp. gmOTU22 Ox000071,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema sp. gmOTU22 Ox000071
-GCA_046562965.1_FP01_Nw_1,3404847,Nosema wisconsonii,FP01,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema wisconsonii
-GCA_046562995.1_FV49_Nw_1,3404847,Nosema wisconsonii,Fv49,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Nosema,Nosema wisconsonii
-GCA_985801395.1_iyForRufa2.microsporidian_1.1,3417534,Nosematidae sp. gmOTU23 NHMUK014425611,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,,Nosematidae sp. gmOTU23 NHMUK014425611
+GCA_046563025.1_PP3_Na_1,3121251,Nosema astafloridana,PP3,Microsporidia,,,,,Nosematidae,Nosema,Nosema astafloridana
+GCA_046563065.1_PS1_Na_1,3121251,Nosema astafloridana,PS1,Microsporidia,,,,,Nosematidae,Nosema,Nosema astafloridana
+GCA_000383075.1_NosBomCQ1_v1.0,578461,Nosema bombycis CQ1,CQ1,Microsporidia,,,,,Nosematidae,Nosema,Nosema bombycis
+GCA_015832245.1_ASM1583224v1,83296,Nosema granulosis,Ou3-Ou53,Microsporidia,,,,,Nosematidae,Nosema,Nosema granulosis
+GCA_028335825.1_nosMus_AU001_v1,2873936,Nosema muscidifuracis,AU001,Microsporidia,,,,,Nosematidae,Nosema,Nosema muscidifuracis
+GCA_046563365.1_FR26_Nr_1,3121250,Nosema rusticus,FR26,Microsporidia,,,,,Nosematidae,Nosema,Nosema rusticus
+GCA_985801995.1_iyVulBima1.microsporidian_1.1,3417529,Nosema sp. gmOTU18 Ox002557,,Microsporidia,,,,,Nosematidae,Nosema,Nosema sp. gmOTU18 Ox002557
+GCA_986191025.1_iyAmbProt1.microsporidian_1.1,3417530,Nosema sp. gmOTU19 Ox001795,,Microsporidia,,,,,Nosematidae,Nosema,Nosema sp. gmOTU19 Ox001795
+GCA_985805755.1_ihCicViri2.microsporidian_1.1,3417531,Nosema sp. gmOTU20 Ox002937,,Microsporidia,,,,,Nosematidae,Nosema,Nosema sp. gmOTU20 Ox002937
+GCA_985568285.1_ilEudLacu3.microsporidian_1.1,3417532,Nosema sp. gmOTU21 Ox000576,,Microsporidia,,,,,Nosematidae,Nosema,Nosema sp. gmOTU21 Ox000576
+GCA_986195055.1_ilMytImpu1.microsporidian_1.1,3417533,Nosema sp. gmOTU22 Ox000071,,Microsporidia,,,,,Nosematidae,Nosema,Nosema sp. gmOTU22 Ox000071
+GCA_046562965.1_FP01_Nw_1,3404847,Nosema wisconsonii,FP01,Microsporidia,,,,,Nosematidae,Nosema,Nosema wisconsonii
+GCA_046562995.1_FV49_Nw_1,3404847,Nosema wisconsonii,Fv49,Microsporidia,,,,,Nosematidae,Nosema,Nosema wisconsonii
+GCA_985801395.1_iyForRufa2.microsporidian_1.1,3417534,Nosematidae sp. gmOTU23 NHMUK014425611,,Microsporidia,,,,,Nosematidae,,Nosematidae sp. gmOTU23 NHMUK014425611
 GCA_030573195.1_ASM3057319v1,45538,Nothofagozyma chilensis,NRRL Y-17141,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Cephaloascaceae,Nothofagozyma,Nothofagozyma chilensis
 GCA_022345685.2_ASM2234568v2,1167255,Nothomitra cinnamomea,,Ascomycota,Pezizomycotina,Geoglossomycetes,,,,Nothomitra,Nothomitra cinnamomea
 GCA_978805995.1_Cp1602_genome,2060155,Nothopassalora personata,,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Mycosphaerellales,Mycosphaerellaceae,Nothopassalora,Nothopassalora personata
@@ -15545,7 +15545,7 @@ GCA_059794085.1_ASM5979408v1,998351,Notoparmelia tenuirima,21554 MAF-Lich,Ascomy
 GCA_016906335.1_ASM1690633v1,2605921,Novakomyces olei,NCAIM Y.02187,Ascomycota,Taphrinomycotina,Novakomycetes,,Novakomycetales,Novakomycetaceae,Novakomyces,Novakomyces olei
 GCA_026955015.1_ASM2695501v1,2732417,Nowakowskiella sp. JEL0078,JEL0078,Chytridiomycota,Chytridiomycotina,Chytridiomycetes,,Cladochytriales,Nowakowskiellaceae,Nowakowskiella,Nowakowskiella sp. JEL0078
 GCA_027600645.1_ASM2760064v1,2732418,Nowakowskiella sp. JEL0407,JEL0407,Chytridiomycota,Chytridiomycotina,Chytridiomycetes,,Cladochytriales,Nowakowskiellaceae,Nowakowskiella,Nowakowskiella sp. JEL0407
-GCA_049996435.1_ASM4999643v1,1300064,Nucleospora cyclopteri,Lamicii,Microsporidia,Microsporidiomycotina,,,,Enterocytozoonidae,Nucleospora,Nucleospora cyclopteri
+GCA_049996435.1_ASM4999643v1,1300064,Nucleospora cyclopteri,Lamicii,Microsporidia,,,,,Enterocytozoonidae,Nucleospora,Nucleospora cyclopteri
 GCA_001687445.1_Obbri1,1052685,Obba rivulosa,3A-2,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Gelatoporiaceae,Obba,Obba rivulosa
 GCA_025765595.1_Obemuc1,110081,Obelidium mucronatum,JEL802,Chytridiomycota,Chytridiomycotina,Chytridiomycetes,,Chytridiales,Chytriomycetaceae,Obelidium,Obelidium mucronatum
 GCA_964255815.1_public_SRR14722210_metabat2_bin.3,2488735,Obscuroplaca camptidia,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Obscuroplaca,Obscuroplaca camptidia
@@ -15878,12 +15878,12 @@ GCA_011066875.1_ASM1106687v1,2813651,Orbilia oligospora,TWF788,Ascomycota,Pezizo
 GCA_011066845.1_ASM1106684v1,2813651,Orbilia oligospora,TWF970,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Orbilia,Orbilia oligospora
 GCF_000225545.1_AOL24927_1.0,756982,Orbilia oligospora ATCC 24927,ATCC 24927,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Orbilia,Orbilia oligospora
 GCA_036971405.1_ASM3697140v1,315950,Orbilia quercus,CGMCC 3.6762,Ascomycota,Pezizomycotina,Orbiliomycetes,,Orbiliales,Orbiliaceae,Orbilia,Orbilia quercus
-GCA_004325055.1_Ordospora_FISK_v1,174685,Ordospora colligata,FI-SK-17-1,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora colligata
-GCA_004324935.1_Ordospora_GBEP_v1,174685,Ordospora colligata,GB-EP-1,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora colligata
-GCA_052575955.1_ASM5257595v1,174685,Ordospora colligata,GB-LK1-1,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora colligata
-GCA_004324945.1_Ordospora_NOV7_v1,174685,Ordospora colligata,NO-V-7,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora colligata
-GCF_000803265.1_ASM80326v1,1354746,Ordospora colligata OC4,OC4,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora colligata
-GCF_021821965.1_FI-F-10_v._1,3039483,Ordospora pajunii,FI-F-10,Microsporidia,Microsporidiomycotina,,,,Ordosporidae,Ordospora,Ordospora pajunii
+GCA_004325055.1_Ordospora_FISK_v1,174685,Ordospora colligata,FI-SK-17-1,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora colligata
+GCA_004324935.1_Ordospora_GBEP_v1,174685,Ordospora colligata,GB-EP-1,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora colligata
+GCA_052575955.1_ASM5257595v1,174685,Ordospora colligata,GB-LK1-1,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora colligata
+GCA_004324945.1_Ordospora_NOV7_v1,174685,Ordospora colligata,NO-V-7,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora colligata
+GCF_000803265.1_ASM80326v1,1354746,Ordospora colligata OC4,OC4,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora colligata
+GCF_021821965.1_FI-F-10_v._1,3039483,Ordospora pajunii,FI-F-10,Microsporidia,,,,,Ordosporidae,Ordospora,Ordospora pajunii
 GCA_030573315.1_ASM3057331v1,46252,Osmozyma mogii,NRRL Y-17032,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Osmozyma,Osmozyma mogii
 GCA_030582955.1_ASM3058295v1,85573,Osmozyma tolerans,NRRL Y-48705,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Osmozyma,Osmozyma tolerans
 GCA_054643205.1_ASM5464320v1,3569803,Ovatospora sinensis,GZUIFR 23.002,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Ovatospora,Ovatospora sinensis
@@ -15982,8 +15982,8 @@ GCA_051997855.1_ASM5199785v1,1033293,Panaeolus rickenii,22TF01217,Basidiomycota,
 GCA_051997835.1_ASM5199783v1,330933,Panaeolus semiovatus,ZRL20201278,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,,Panaeolus,Panaeolus semiovatus
 GCA_051997775.1_ASM5199777v1,3414281,Panaeolus sp. B733_7,B733_7,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,,Panaeolus,Panaeolus sp. B733_7
 GCA_051997735.1_ASM5199773v1,3101527,Panaeolus sp. ZRL20220850,ZRL20220850,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,,Panaeolus,Panaeolus sp. ZRL20220850
-GCA_024243955.1_peph_JUm1396,1938578,Pancytospora epiphaga,JUm1396,Microsporidia,Microsporidiomycotina,,,,,Pancytospora,Pancytospora epiphaga
-GCA_023647555.1_nphi_JUm1505,1923975,Pancytospora philotis,JUm1505,Microsporidia,Microsporidiomycotina,,,,,Pancytospora,Pancytospora philotis
+GCA_024243955.1_peph_JUm1396,1938578,Pancytospora epiphaga,JUm1396,Microsporidia,,,,,,Pancytospora,Pancytospora epiphaga
+GCA_023647555.1_nphi_JUm1505,1923975,Pancytospora philotis,JUm1505,Microsporidia,,,,,,Pancytospora,Pancytospora philotis
 GCA_013387415.1_ASM1338741v1,160031,Panellus pusillus,LMB36,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Mycenaceae,Panellus,Panellus pusillus
 GCA_965154625.1_gfPanStip1.1,5636,Panellus stipticus,,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Mycenaceae,Panellus,Panellus stipticus
 GCA_964257215.1_public_SRR14721953_concoct_bin.46,578684,Pannaria tavaresii,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Peltigerales,Pannariaceae,Pannaria,Pannaria tavaresii
@@ -16045,7 +16045,7 @@ GCA_052323575.1_ASM5232357v1,1075102,Paraleptosphaeria praetermissa,CBS 114591,A
 GCA_037176845.1_USDA_PpaGH12_1.0,297713,Paramarasmius palmivorus,GH-12,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Agaricales,Marasmiaceae,Paramarasmius,Paramarasmius palmivorus
 GCA_056747715.1_ASM5674771v1,2818396,Parametarhizium changbaiense,SGSF125,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Parametarhizium,Parametarhizium changbaiense
 GCA_056747755.1_ASM5674775v1,2818397,Parametarhizium hingganense,SGSF355,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Parametarhizium,Parametarhizium hingganense
-GCA_002794465.1_KSL3_v6,1246581,Paramicrosporidium saccamoebae,KSL3,Rozellomycota,Rozellomycotina,,,,,Paramicrosporidium,Paramicrosporidium saccamoebae
+GCA_002794465.1_KSL3_v6,1246581,Paramicrosporidium saccamoebae,KSL3,Rozellomycota,,,,,,Paramicrosporidium,Paramicrosporidium saccamoebae
 GCA_023375755.1_ASM2337575v1,1859967,Paramyrothecium foliicola,TJWQPF1,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Stachybotryaceae,Paramyrothecium,Paramyrothecium foliicola
 GCA_003012165.1_Myrothecium_roridum_NRRL2183_MRORI_contigs,1859971,Paramyrothecium roridum,NRRL 2183,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Stachybotryaceae,Paramyrothecium,Paramyrothecium roridum
 GCA_020881915.1_ASM2088191v1,2884823,Paramyrothecium sp. XJ0827,XJ0827,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Stachybotryaceae,Paramyrothecium,Paramyrothecium sp. XJ0827
@@ -16064,10 +16064,10 @@ GCA_030544205.1_ASM3054420v1,798071,Paraphoma chrysanthemicola,DS-84,Ascomycota,
 GCA_020744225.1_Parch1,798071,Paraphoma chrysanthemicola,MPI-GEGE-AT-0034,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Paraphoma,Paraphoma chrysanthemicola
 GCA_020744215.1_Parchr1,798071,Paraphoma chrysanthemicola,MPI-SDFR-AT-0120,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Paraphoma,Paraphoma chrysanthemicola
 GCA_001748405.1_ParaphomaB479_1.0,1804209,Paraphoma sp. B47-9,B47-9,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Phaeosphaeriaceae,Paraphoma,Paraphoma sp. B47-9
-GCA_060697205.1_ASM6069720v1,1500003,Paraphysoderma sedebokerense,EPG02,Blastocladiomycota,Blastocladiomycotina,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
-GCA_051201325.1_ASM5120132v1,1500003,Paraphysoderma sedebokerense,FD61,Blastocladiomycota,Blastocladiomycotina,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
-GCA_025602915.1_Parsed1,1500003,Paraphysoderma sedebokerense,JEL821,Blastocladiomycota,Blastocladiomycotina,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
-GCA_048544345.1_ASM4854434v1,1500003,Paraphysoderma sedebokerense,PS1,Blastocladiomycota,Blastocladiomycotina,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
+GCA_060697205.1_ASM6069720v1,1500003,Paraphysoderma sedebokerense,EPG02,Blastocladiomycota,,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
+GCA_051201325.1_ASM5120132v1,1500003,Paraphysoderma sedebokerense,FD61,Blastocladiomycota,,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
+GCA_025602915.1_Parsed1,1500003,Paraphysoderma sedebokerense,JEL821,Blastocladiomycota,,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
+GCA_048544345.1_ASM4854434v1,1500003,Paraphysoderma sedebokerense,PS1,Blastocladiomycota,,Physodermatomycetes,,Physodermatales,Physodermataceae,Paraphysoderma,Paraphysoderma sedebokerense
 GCA_036250105.1_LBCF1,2823771,Parasarocladium wereldwijsianum,CBS 147226,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Sarocladiaceae,Parasarocladium,Parasarocladium wereldwijsianum
 GCA_949357655.1_NO1_Genome_Updated,1442378,Parascedosporium putredinis,,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Microascaceae,Parascedosporium,Parascedosporium putredinis
 GCA_000938895.1_PP.v1,35722,Parasitella parasitica,CBS 412.66 substr. NGI-315 ade-,Mucoromycota,Mucoromycotina,Mucoromycetes,,Mucorales,Mucoraceae,Parasitella,Parasitella parasitica
@@ -16299,7 +16299,7 @@ GCA_010093705.1_Patat1,1346257,Patellaria atrata CBS 101060,CBS 101060,Ascomycot
 GCA_014904835.1_Paxam1,1132860,Paxillus ammoniavirescens,Pou09.2,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Paxillaceae,Paxillus,Paxillus ammoniavirescens
 GCA_000827475.1_Paxillus_involutus_ATCC_200175_v1.0,664439,Paxillus involutus ATCC 200175,ATCC 200175,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Paxillaceae,Paxillus,Paxillus involutus
 GCA_000827395.1_Paxillus_rubicundulus_Ve08.2h10_v1.0,930991,Paxillus rubicundulus Ve08.2h10,Ve08.2h10,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Paxillaceae,Paxillus,Paxillus rubicundulus
-GCA_000412615.1_Orpinomyces_sp._Strain_C1A,1987568,Pecoramyces ruminantium,C1A,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Pecoramyces,Pecoramyces ruminantium
+GCA_000412615.1_Orpinomyces_sp._Strain_C1A,1987568,Pecoramyces ruminantium,C1A,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Pecoramyces,Pecoramyces ruminantium
 GCA_964254465.1_private_X5_concoct_bin.21,2606995,Pectenia cyanoloma,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Peltigerales,Pannariaceae,Pectenia,Pectenia cyanoloma
 GCA_964255295.1_private_X4_concoct_bin.17,1963815,Pectenia plumbea,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Peltigerales,Pannariaceae,Pectenia,Pectenia plumbea
 GCA_001592805.2_ASM159280v2,286661,Peltaster fructicola,LNHT1506,Ascomycota,Pezizomycotina,Dothideomycetes,,,,Peltaster,Peltaster fructicola
@@ -17516,13 +17516,13 @@ GCA_000827315.1_Piloderma_croceum_F_1598_v1.0,765440,Piloderma croceum F 1598,F 
 GCA_964256335.1_public_SRR14722066_metabat2_bin.7,2840247,Pilophorus fibula,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Cladoniaceae,Pilophorus,Pilophorus fibula
 GCA_003614145.1_Pipcy3_1,1907219,Piptocephalis cylindrospora,RSA 2659,Zoopagomycota,Zoopagomycotina,Zoopagomycetes,,Zoopagales,Piptocephalidaceae,Piptocephalis,Piptocephalis cylindrospora
 GCA_025603285.1_Piptie1,1286916,Piptocephalis tieghemiana,RSA 1565,Zoopagomycota,Zoopagomycotina,Zoopagomycetes,,Zoopagales,Piptocephalidaceae,Piptocephalis,Piptocephalis tieghemiana
-GCA_002104945.1_Piromyces_sp._finnis_v3.0,1754191,Piromyces finnis,finn,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces finnis
-GCA_027248965.1_ASM2724896v1,45796,Piromyces sp.,SIG732,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
-GCA_027248865.1_ASM2724886v1,45796,Piromyces sp.,SIG733,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
-GCA_027248725.1_ASM2724872v1,45796,Piromyces sp.,SIG734,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
-GCA_027248365.1_ASM2724836v1,45796,Piromyces sp.,SIG735,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
-GCA_027248545.1_ASM2724854v1,45796,Piromyces sp.,SIG736,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
-GCA_002157105.1_PirspE2_v1.0,73868,Piromyces sp. E2,E2,Neocallimastigomycota,Neocallimastigomycotina,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp. E2
+GCA_002104945.1_Piromyces_sp._finnis_v3.0,1754191,Piromyces finnis,finn,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces finnis
+GCA_027248965.1_ASM2724896v1,45796,Piromyces sp.,SIG732,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
+GCA_027248865.1_ASM2724886v1,45796,Piromyces sp.,SIG733,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
+GCA_027248725.1_ASM2724872v1,45796,Piromyces sp.,SIG734,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
+GCA_027248365.1_ASM2724836v1,45796,Piromyces sp.,SIG735,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
+GCA_027248545.1_ASM2724854v1,45796,Piromyces sp.,SIG736,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp.
+GCA_002157105.1_PirspE2_v1.0,73868,Piromyces sp. E2,E2,Neocallimastigomycota,,Neocallimastigomycetes,,Neocallimastigales,Neocallimastigaceae,Piromyces,Piromyces sp. E2
 GCA_040803275.1_ASM4080327v1,1385992,Piscidiscina leucoxantha,MICH25407,Ascomycota,Pezizomycotina,Pezizomycetes,,Pezizales,Discinaceae,Piscidiscina,Piscidiscina leucoxantha
 GCA_040803895.1_ASM4080389v1,1385992,Piscidiscina leucoxantha,MICH352087,Ascomycota,Pezizomycotina,Pezizomycetes,,Pezizales,Discinaceae,Piscidiscina,Piscidiscina leucoxantha
 GCA_040364805.1_JCM_9041_assembly_v001,5211,Piskurozyma capsuligena,JCM 9041,Basidiomycota,Agaricomycotina,Tremellomycetes,,Filobasidiales,Piskurozymaceae,Piskurozyma,Piskurozyma capsuligena
@@ -17904,7 +17904,7 @@ GCF_001662655.1_ASM166265v1,342668,Pseudogymnoascus verrucosus,UAMH 10579,Ascomy
 GCA_003049395.1_ASM304939v1,42149,Pseudohalonectria lignicola,M95,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Magnaporthales,Ophioceraceae,Pseudohalonectria,Pseudohalonectria lignicola
 GCA_054856435.1_ASM5485643v1,2831505,Pseudohumicola pulvericola,GL11F02,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Sordariales,Chaetomiaceae,Pseudohumicola,Pseudohumicola pulvericola
 GCA_024364755.1_ASM2436475v1,106002,Pseudohyphozyma bogoriensis,ATCC 18809,Basidiomycota,Pucciniomycotina,Microbotryomycetes,,,Chrysozymaceae,Pseudohyphozyma,Pseudohyphozyma bogoriensis
-GCA_001432165.1_ASM143216v1,146866,Pseudoloma neurophilia,MK1,Microsporidia,Microsporidiomycotina,,,,,Pseudoloma,Pseudoloma neurophilia
+GCA_001432165.1_ASM143216v1,146866,Pseudoloma neurophilia,MK1,Microsporidia,,,,,,Pseudoloma,Pseudoloma neurophilia
 GCF_002105095.1_Pseve2,1141098,Pseudomassariella vexata,CBS 129021,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Amphisphaeriales,Pseudomassariaceae,Pseudomassariella,Pseudomassariella vexata
 GCA_058962615.1_ASM5896261v1,2835036,Pseudometarhizium lepidopterorum,KUNCC 11553,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Clavicipitaceae,Pseudometarhizium,Pseudometarhizium lepidopterorum
 GCA_039545275.1_JCM_9035_assembly_v001,105771,Pseudomicrostroma phylloplanum,JCM 9035,Basidiomycota,Ustilaginomycotina,Exobasidiomycetes,,Microstromatales,,Pseudomicrostroma,Pseudomicrostroma phylloplanum
@@ -19465,8 +19465,8 @@ GCA_038090415.1_NY1194094-Rossbeevera-mucosa,3095523,Rossbeevera mucosa,NY119409
 GCA_022497145.1_Roster1,392036,Rostrohypoxylon terebratum,CBS 119137,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Hypoxylaceae,Rostrohypoxylon,Rostrohypoxylon terebratum
 GCA_990050379.1_gdRouPadi1.1,2653846,Roussoella padinae,,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Pleosporales,Thyridariaceae,Roussoella,Roussoella padinae
 GCA_038089855.1_NY2686028-Australopilus-palumanus,2614626,Royoungia palumana,NY2686028,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Royoungia,Royoungia palumana
-GCA_000442015.1_Rozella_k41_t100,988480,Rozella allomycis CSF55,CSF55,Rozellomycota,Rozellomycotina,,,,,Rozella,Rozella allomycis
-GCA_061234795.1_Rozella_sp._PSC023roz_1.0,2737915,Rozella sp. PSC023,PSC023,Rozellomycota,Rozellomycotina,,,,,Rozella,Rozella sp. PSC023
+GCA_000442015.1_Rozella_k41_t100,988480,Rozella allomycis CSF55,CSF55,Rozellomycota,,,,,,Rozella,Rozella allomycis
+GCA_061234795.1_Rozella_sp._PSC023roz_1.0,2737915,Rozella sp. PSC023,PSC023,Rozellomycota,,,,,,Rozella,Rozella sp. PSC023
 GCA_038093575.1_KM192148-Rubinoboletus-rubinus,676150,Rubinoboletus rubinus,KM192148,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Rubinoboletus,Rubinoboletus rubinus
 GCA_038091165.1_MICH24411-Boletus-pulcherrimus,1751885,Rubroboletus pulcherrimus,MICH24411,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Rubroboletus,Rubroboletus pulcherrimus
 GCA_038091115.1_MICH254748-Rubroboletus-rhodosanguineus,1354910,Rubroboletus rhodosanguineus,MICH254748,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Rubroboletus,Rubroboletus rhodosanguineus
@@ -21243,7 +21243,7 @@ GCA_000697055.1_SakVasB4078-1.0,1274794,Saksenaea vasiformis B4078,B4078,Mucorom
 GCA_005059885.1_ASM505988v1,706561,Salinomyces thailandicus,CCFEE 6315,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Mycosphaerellales,Teratosphaeriaceae,Salinomyces,Salinomyces thailandicus
 GCA_029952725.1_ASM2995272v1,392538,Salmacisia buchloeana,OK1,Basidiomycota,Ustilaginomycotina,Exobasidiomycetes,,Tilletiales,Tilletiaceae,Salmacisia,Salmacisia buchloeana
 GCA_001455915.2_ASM145591v2,797268,Samsoniella hepiali,FENG,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Cordycipitaceae,Samsoniella,Samsoniella hepiali
-GCA_018985235.1_ASM1898523v1,2020955,Sanchytrium tribonematis,X-128,Sanchytriomycota,Sanchytriomycotina,Sanchytriomycetes,,Sanchytriales,Sanchytriaceae,Sanchytrium,Sanchytrium tribonematis
+GCA_018985235.1_ASM1898523v1,2020955,Sanchytrium tribonematis,X-128,Sanchytriomycota,,Sanchytriomycetes,,Sanchytriales,Sanchytriaceae,Sanchytrium,Sanchytrium tribonematis
 GCA_001481415.2_ASM148141v2,108892,Sanghuangporus baumii,821,Basidiomycota,Agaricomycotina,Agaricomycetes,,Hymenochaetales,Hymenochaetaceae,Sanghuangporus,Sanghuangporus baumii
 GCA_048932585.1_ASM4893258v1,108892,Sanghuangporus baumii,KMRB15090420,Basidiomycota,Agaricomycotina,Agaricomycetes,,Hymenochaetales,Hymenochaetaceae,Sanghuangporus,Sanghuangporus baumii
 GCA_016618145.1_ASM1661814v1,1659843,Sanghuangporus lonicericola,SCIM 3001,Basidiomycota,Agaricomycotina,Agaricomycetes,,Hymenochaetales,Hymenochaetaceae,Sanghuangporus,Sanghuangporus lonicericola
@@ -21783,7 +21783,7 @@ GCA_023628875.1_ASM2362887v1,2939548,Sordariomycetes sp. R4601,R4601,Ascomycota,
 GCA_023628835.1_ASM2362883v1,2939549,Sordariomycetes sp. S4602,S4602,Ascomycota,Pezizomycotina,Sordariomycetes,,,,,Sordariomycetes sp. S4602
 GCA_037042185.1_ASM3704218v1,3092743,Sordariomycetes sp. S80-01Y,S80-01Y,Ascomycota,Pezizomycotina,Sordariomycetes,,,,,Sordariomycetes sp. S80-01Y
 GCA_963379365.1_SMGC_7567_bin.1_MetaWRAP_v1.2.1_MAG,2011687,Sordariomycetidae sp.,,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,,,,Sordariomycetidae sp.
-GCA_051624525.1_ASM5162452v1,3075319,Sorochytrium milnesiophthora,CZEUM2018,Blastocladiomycota,Blastocladiomycotina,Blastocladiomycetes,,Blastocladiales,Sorochytriaceae,Sorochytrium,Sorochytrium milnesiophthora
+GCA_051624525.1_ASM5162452v1,3075319,Sorochytrium milnesiophthora,CZEUM2018,Blastocladiomycota,,Blastocladiomycetes,,Blastocladiales,Sorochytriaceae,Sorochytrium,Sorochytrium milnesiophthora
 GCA_030557975.1_ASM3055797v1,45588,Soucietia sequanensis,NRRL Y-17682T,Ascomycota,Saccharomycotina,Pichiomycetes,,Serinales,Metschnikowiaceae,Soucietia,Soucietia sequanensis
 GCF_003851025.1_SCP_1.1,139825,Sparassis crispa,,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Sparassidaceae,Sparassis,Sparassis crispa
 GCA_050233555.1_Spalat1,1202976,Sparassis latifolia,CCMJ1100,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Sparassidaceae,Sparassis,Sparassis latifolia
@@ -21936,17 +21936,17 @@ GCA_042257725.1_ASM4225772v1,5173,Sporothrix stenoceras,CMW 5347,Ascomycota,Pezi
 GCA_963921895.1_CBS139747_annotated_assembly,1805982,Sporothrix thermara,,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Ophiostomatales,Ophiostomataceae,Sporothrix,Sporothrix thermara
 GCA_016097105.2_SVAR_v1.1,599851,Sporothrix variecibatus,CBS 121960,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Ophiostomatales,Ophiostomataceae,Sporothrix,Sporothrix variecibatus
 GCA_021396255.1_ASM2139625v1,599851,Sporothrix variecibatus,CBS 121961,Ascomycota,Pezizomycotina,Sordariomycetes,Sordariomycetidae,Ophiostomatales,Ophiostomataceae,Sporothrix,Sporothrix variecibatus
-GCA_001887945.1_ASM188794v1,51541,Spraguea lophii,Celtic Deep,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011076955.1_ASM1107695v1,51541,Spraguea lophii,New Brunswick 1,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011076965.1_ASM1107696v1,51541,Spraguea lophii,New Brunswick 4,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011076975.1_ASM1107697v1,51541,Spraguea lophii,New Brunswick 8,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011074935.1_ASM1107493v1,51541,Spraguea lophii,New Brunswick 9,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011074965.1_ASM1107496v1,51541,Spraguea lophii,New Jersey JS61,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011074945.1_ASM1107494v1,51541,Spraguea lophii,New Jersey RM18,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_011074975.1_ASM1107497v1,51541,Spraguea lophii,New Jersey RW92,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_001888035.1_ASM188803v1,51541,Spraguea lophii,North Atlantic,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_001887975.1_ASM188797v1,51541,Spraguea lophii,RA12034,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
-GCA_000430065.1_Sprlop1.0,1358809,Spraguea lophii 42_110,42_110,Microsporidia,Microsporidiomycotina,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_001887945.1_ASM188794v1,51541,Spraguea lophii,Celtic Deep,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011076955.1_ASM1107695v1,51541,Spraguea lophii,New Brunswick 1,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011076965.1_ASM1107696v1,51541,Spraguea lophii,New Brunswick 4,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011076975.1_ASM1107697v1,51541,Spraguea lophii,New Brunswick 8,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011074935.1_ASM1107493v1,51541,Spraguea lophii,New Brunswick 9,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011074965.1_ASM1107496v1,51541,Spraguea lophii,New Jersey JS61,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011074945.1_ASM1107494v1,51541,Spraguea lophii,New Jersey RM18,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_011074975.1_ASM1107497v1,51541,Spraguea lophii,New Jersey RW92,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_001888035.1_ASM188803v1,51541,Spraguea lophii,North Atlantic,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_001887975.1_ASM188797v1,51541,Spraguea lophii,RA12034,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
+GCA_000430065.1_Sprlop1.0,1358809,Spraguea lophii 42_110,42_110,Microsporidia,,,,,Spragueidae,Spraguea,Spraguea lophii
 GCA_051941405.1_KEW_Sqsp,3058874,Squamulea sp. 1 TL-2023,LIQ196BLSP,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Squamulea,Squamulea sp. 1 TL-2023
 GCA_051941385.1_KEW_Sqsq,1301575,Squamulea squamosa,LIQ197SQSQ,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Squamulea,Squamulea squamosa
 GCA_001021365.1_ASM102136v1,74722,Stachybotrys chartarum,51-11,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Stachybotryaceae,Stachybotrys,Stachybotrys chartarum
@@ -22729,7 +22729,7 @@ GCA_964263525.1_PYCC_2996,3680299,Torulaspora ventriculi,,Ascomycota,Saccharomyc
 GCA_055860815.1_ASM5586081v1,2010846,Toshionella taiwanensis,CBS 141494,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Microascales,Ceratocystidaceae,Toshionella,Toshionella taiwanensis
 GCA_010583015.1_Totfu1,1048955,Tothia fuscella,CBS 130266,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Venturiales,Cylindrosympodiaceae,Tothia,Tothia fuscella
 GCA_019828555.1_ASM1982855v1,470064,Toxicocladosporium irritans,R-O6-OCP3,Ascomycota,Pezizomycotina,Dothideomycetes,Dothideomycetidae,Cladosporiales,Cladosporiaceae,Toxicocladosporium,Toxicocladosporium irritans
-GCA_986194805.1_ilCraPere1.microsporidian_1.1,72359,Trachipleistophora hominis,,Microsporidia,Microsporidiomycotina,,,,Pleistophoridae,Trachipleistophora,Trachipleistophora hominis
+GCA_986194805.1_ilCraPere1.microsporidian_1.1,72359,Trachipleistophora hominis,,Microsporidia,,,,,Pleistophoridae,Trachipleistophora,Trachipleistophora hominis
 GCA_022385765.1_Traci1,575983,Trametes cingulata,BRFM 1805,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Trametes,Trametes cingulata
 GCA_000765035.1_BN946,5643,Trametes cinnabarina,BRFM137,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Trametes,Trametes cinnabarina
 GCA_000787515.1_ASM78751v1,5643,Trametes cinnabarina,FP 104138-Sp,Basidiomycota,Agaricomycotina,Agaricomycetes,,Polyporales,Polyporaceae,Trametes,Trametes cinnabarina
@@ -23339,7 +23339,7 @@ GCA_038094535.1_BD634-Tubosaeta-sp2,2842282,Tubosaeta aff. alveolata,UT-M0000147
 GCA_038094375.1_BD686-Tubosaeta-aff-heterosetosa,2842283,Tubosaeta aff. heterosetosa,UT-M0000034,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Tubosaeta,Tubosaeta aff. heterosetosa
 GCA_038094275.1_BD806-Tubosaeta-sp1,353651,Tubosaeta brunneosetosa,UT-M0000422,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Tubosaeta,Tubosaeta brunneosetosa
 GCA_041721665.1_ZimZam359-Xerocomus,3134617,Tubosaeta sp. UT-M0002040,UT-M0002040,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Tubosaeta,Tubosaeta sp. UT-M0002040
-GCA_004000155.1_ASM400015v1,291195,Tubulinosema ratisbonensis,Franzen,Microsporidia,Microsporidiomycotina,,,,Tubulinosematidae,Tubulinosema,Tubulinosema ratisbonensis
+GCA_004000155.1_ASM400015v1,291195,Tubulinosema ratisbonensis,Franzen,Microsporidia,,,,,Tubulinosematidae,Tubulinosema,Tubulinosema ratisbonensis
 GCA_964255215.1_public_SRR14722026_metabat2_bin.4,404712,Tuckermannopsis ciliaris,,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Lecanorales,Parmeliaceae,Tuckermannopsis,Tuckermannopsis ciliaris
 GCA_000827465.1_Tulasnella_calospora_AL13_4D_v1.0,1051891,Tulasnella calospora MUT 4182,MUT 4182,Basidiomycota,Agaricomycotina,Agaricomycetes,,Cantharellales,Tulasnellaceae,Tulasnella,Tulasnella calospora
 GCA_019632275.1_Tulasn330_1.0,2600220,Tulasnella sp. 330,330,Basidiomycota,Agaricomycotina,Agaricomycetes,,Cantharellales,Tulasnellaceae,Tulasnella,Tulasnella sp. 330
@@ -23523,25 +23523,25 @@ GCA_001736075.1_ASM173607v1,249492,Ustilago xerochloae,UMa702,Basidiomycota,Usti
 GCA_022496955.1_KdCBS826_1,110526,Ustulina deusta,CBS 826.72,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Ustulina,Ustulina deusta
 GCA_002081935.3_Kretzschmaria_deusta_v3,110526,Ustulina deusta,DSM 104547,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Ustulina,Ustulina deusta
 GCA_023159155.1_Kredeu1,110526,Ustulina deusta,IL1129,Ascomycota,Pezizomycotina,Sordariomycetes,Xylariomycetidae,Xylariales,Xylariaceae,Ustulina,Ustulina deusta
-GCA_000447185.1_NapisBRLv01,1037528,Vairimorpha apis BRL 01,BRL 01,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha apis
-GCA_059492115.1_UIUC_Nbom_1,40135,Vairimorpha bombi,O17.01,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha bombi
-GCA_036780745.1_ASM3678074v1,40135,Vairimorpha bombi,VR1,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha bombi
-GCA_004919615.1_Ncer_3.0,40302,Vairimorpha ceranae,BRL,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
-GCF_000988165.1_ASM98816v1,40302,Vairimorpha ceranae,PA08 1199,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
-GCF_000182985.1_ASM18298v1,578460,Vairimorpha ceranae BRL01,BRL01,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
-GCF_036630325.1_ASM3663032v1,6039,Vairimorpha necatrix,Illinois isolate,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha necatrix
-GCA_985568165.1_ilEpiFoen1.microsporidian_1.1_alternate_haplotypes,3417517,Vairimorpha sp. gmOTU11 Ox002490,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU11 Ox002490
-GCA_986194925.1_ilBlaLact1.microsporidian_1.1,3417518,Vairimorpha sp. gmOTU12 Ox000033,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU12 Ox000033
-GCA_985568155.1_ilYpoCagn5.microsporidian_1.1_alternate_haplotypes,3417519,Vairimorpha sp. gmOTU13 SAN23001243,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU13 SAN23001243
-GCA_986194725.1_iyChoSubc1.microsporidian_1.1,3417520,Vairimorpha sp. gmOTU14 Ox002408,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU14 Ox002408
-GCA_986264945.1_ilEreLige1.microsporidian_1.1,3417521,Vairimorpha sp. gmOTU15 SAN0000875,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU15 SAN0000875
-GCA_986264975.1_ilNocJanh1.microsporidian_1.1,3417522,Vairimorpha sp. gmOTU16 NHMUK010884576,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU16 NHMUK010884576
-GCA_986194575.1_ilOchDupl1.microsporidian_1.1,3417523,Vairimorpha sp. gmOTU17 SAN00002588,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU17 SAN00002588
-GCA_985803815.1_iyNetVirg2.microsporidian_1.1,3417526,Vairimorpha sp. gmOTU4 NHMUK014451568,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 NHMUK014451568
-GCA_985568055.1_idPhaFune2.microsporidian_1.1,3417525,Vairimorpha sp. gmOTU4 NHMUK015059427,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 NHMUK015059427
-GCA_985800635.1_iySphCras2.microsporidian_1.1,3417524,Vairimorpha sp. gmOTU4 Ox003106,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 Ox003106
-GCA_986195235.1_iyCepSpin2.microsporidian_1.1_alternate_haplotype,3417528,Vairimorpha sp. gmOTU5 NHMUK014536986,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU5 NHMUK014536986
-GCA_985805795.1_ihGraVent1.microsporidian_1.1,3417527,Vairimorpha sp. gmOTU5 Ox002256,,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU5 Ox002256
+GCA_000447185.1_NapisBRLv01,1037528,Vairimorpha apis BRL 01,BRL 01,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha apis
+GCA_059492115.1_UIUC_Nbom_1,40135,Vairimorpha bombi,O17.01,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha bombi
+GCA_036780745.1_ASM3678074v1,40135,Vairimorpha bombi,VR1,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha bombi
+GCA_004919615.1_Ncer_3.0,40302,Vairimorpha ceranae,BRL,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
+GCF_000988165.1_ASM98816v1,40302,Vairimorpha ceranae,PA08 1199,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
+GCF_000182985.1_ASM18298v1,578460,Vairimorpha ceranae BRL01,BRL01,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha ceranae
+GCF_036630325.1_ASM3663032v1,6039,Vairimorpha necatrix,Illinois isolate,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha necatrix
+GCA_985568165.1_ilEpiFoen1.microsporidian_1.1_alternate_haplotypes,3417517,Vairimorpha sp. gmOTU11 Ox002490,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU11 Ox002490
+GCA_986194925.1_ilBlaLact1.microsporidian_1.1,3417518,Vairimorpha sp. gmOTU12 Ox000033,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU12 Ox000033
+GCA_985568155.1_ilYpoCagn5.microsporidian_1.1_alternate_haplotypes,3417519,Vairimorpha sp. gmOTU13 SAN23001243,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU13 SAN23001243
+GCA_986194725.1_iyChoSubc1.microsporidian_1.1,3417520,Vairimorpha sp. gmOTU14 Ox002408,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU14 Ox002408
+GCA_986264945.1_ilEreLige1.microsporidian_1.1,3417521,Vairimorpha sp. gmOTU15 SAN0000875,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU15 SAN0000875
+GCA_986264975.1_ilNocJanh1.microsporidian_1.1,3417522,Vairimorpha sp. gmOTU16 NHMUK010884576,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU16 NHMUK010884576
+GCA_986194575.1_ilOchDupl1.microsporidian_1.1,3417523,Vairimorpha sp. gmOTU17 SAN00002588,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU17 SAN00002588
+GCA_985803815.1_iyNetVirg2.microsporidian_1.1,3417526,Vairimorpha sp. gmOTU4 NHMUK014451568,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 NHMUK014451568
+GCA_985568055.1_idPhaFune2.microsporidian_1.1,3417525,Vairimorpha sp. gmOTU4 NHMUK015059427,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 NHMUK015059427
+GCA_985800635.1_iySphCras2.microsporidian_1.1,3417524,Vairimorpha sp. gmOTU4 Ox003106,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU4 Ox003106
+GCA_986195235.1_iyCepSpin2.microsporidian_1.1_alternate_haplotype,3417528,Vairimorpha sp. gmOTU5 NHMUK014536986,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU5 NHMUK014536986
+GCA_985805795.1_ihGraVent1.microsporidian_1.1,3417527,Vairimorpha sp. gmOTU5 Ox002256,,Microsporidia,,,,,Nosematidae,Vairimorpha,Vairimorpha sp. gmOTU5 Ox002256
 GCA_054601055.1_ASM5460105v1,3469102,Vanderwaltozyma osmotolerans,AH1110,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycetales,Saccharomycetaceae,Vanderwaltozyma,Vanderwaltozyma osmotolerans
 GCA_054601035.1_ASM5460103v1,3469102,Vanderwaltozyma osmotolerans,AH1119,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycetales,Saccharomycetaceae,Vanderwaltozyma,Vanderwaltozyma osmotolerans
 GCA_030557625.1_ASM3055762v1,36033,Vanderwaltozyma polyspora,NRRL Y-8283,Ascomycota,Saccharomycotina,Saccharomycetes,,Saccharomycetales,Saccharomycetaceae,Vanderwaltozyma,Vanderwaltozyma polyspora
@@ -23566,8 +23566,8 @@ GCA_051942445.1_KEW_Vafl,3058858,Variospora cf. flavescens,LIQ245VASP,Ascomycota
 GCA_051941765.1_KEW_Vafu,3058865,Variospora fuerteventurae,LIQ242VAFU,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Variospora,Variospora fuerteventurae
 GCA_051942325.1_KEW_Vasp1,3058882,Variospora sp. 1 TL-2023,LIQ251GYDE,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Variospora,Variospora sp. 1 TL-2023
 GCA_051941705.1_KEW_Vave,1301595,Variospora velana,LIQ163CAVE,Ascomycota,Pezizomycotina,Lecanoromycetes,Lecanoromycetidae,Teloschistales,Teloschistaceae,Variospora,Variospora velana
-GCA_985805035.1_idAstConc1.microsporidian_1.1,103449,Vavraia culicis,,Microsporidia,Microsporidiomycotina,,,,Pleistophoridae,Vavraia,Vavraia culicis
-GCF_000192795.1_Vavr_culi_floridensis_V1,948595,Vavraia culicis subsp. floridensis,floridensis,Microsporidia,Microsporidiomycotina,,,,Pleistophoridae,Vavraia,Vavraia culicis
+GCA_985805035.1_idAstConc1.microsporidian_1.1,103449,Vavraia culicis,,Microsporidia,,,,,Pleistophoridae,Vavraia,Vavraia culicis
+GCF_000192795.1_Vavr_culi_floridensis_V1,948595,Vavraia culicis subsp. floridensis,floridensis,Microsporidia,,,,,Pleistophoridae,Vavraia,Vavraia culicis
 GCA_038088635.1_VeloBol-ISO,2800115,Veloboletus limbatus,NY1393645,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Veloboletus,Veloboletus limbatus
 GCA_038089715.1_NY796126-Veloporphyrellus-conicus,1382505,Veloporphyrellus conicus,NY796126,Basidiomycota,Agaricomycotina,Agaricomycetes,Agaricomycetidae,Boletales,Boletaceae,Veloporphyrellus,Veloporphyrellus conicus
 GCA_003690305.1_ASM369030v1,86256,Venturia asperata,2202,Ascomycota,Pezizomycotina,Dothideomycetes,Pleosporomycetidae,Venturiales,Venturiaceae,Venturia,Venturia asperata
@@ -23830,7 +23830,7 @@ GCA_060229585.1_ASM6022958v1,3735576,Vishniacozyma sp. CLIB4442,CLIB4442,Basidio
 GCA_060229625.1_ASM6022962v1,3738246,Vishniacozyma sp. CLIB4443,CLIB4443,Basidiomycota,Agaricomycotina,Tremellomycetes,,Tremellales,Bulleribasidiaceae,Vishniacozyma,Vishniacozyma sp. CLIB4443
 GCA_060229505.1_ASM6022950v1,3735669,Vishniacozyma sp. CLIB4449,CLIB4449,Basidiomycota,Agaricomycotina,Tremellomycetes,,Tremellales,Bulleribasidiaceae,Vishniacozyma,Vishniacozyma sp. CLIB4449
 GCA_017654735.1_ASM1765473v1,1895944,Vishniacozyma victoriae,T18_1_22C,Basidiomycota,Agaricomycotina,Tremellomycetes,,Tremellales,Bulleribasidiaceae,Vishniacozyma,Vishniacozyma victoriae
-GCF_000231115.1_Vitt_corn_V1,993615,Vittaforma corneae ATCC 50505,ATCC 50505,Microsporidia,Microsporidiomycotina,,,,Nosematidae,Vittaforma,Vittaforma corneae
+GCF_000231115.1_Vitt_corn_V1,993615,Vittaforma corneae ATCC 50505,ATCC 50505,Microsporidia,,,,,Nosematidae,Vittaforma,Vittaforma corneae
 GCA_045529505.1_TL_SC_CBS144385,3715759,Volutella ciliata,CBS 144385,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Nectriaceae,Volutella,Volutella ciliata
 GCA_045529535.1_TL_SC_CBS191.65,3715759,Volutella ciliata,CBS 191.65,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Nectriaceae,Volutella,Volutella ciliata
 GCA_034401135.1_ASM3440113v1,1053262,Volutella citrinella,GUCC2219,Ascomycota,Pezizomycotina,Sordariomycetes,Hypocreomycetidae,Hypocreales,Nectriaceae,Volutella,Volutella citrinella
